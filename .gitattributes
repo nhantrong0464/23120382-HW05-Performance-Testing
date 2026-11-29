@@ -1,2 +1,4 @@
 results/stress/23120382_Stress_20261127.jtl filter=lfs diff=lfs merge=lfs -text
 results/soak/23120382_Load_20261127_Soak.jtl filter=lfs diff=lfs merge=lfs -text
+results/stress/23120382_Stress_20261127_wal.jtl filter=lfs diff=lfs merge=lfs -text
+results/stress/23120382_Stress_20261127_baseline.jtl filter=lfs diff=lfs merge=lfs -text

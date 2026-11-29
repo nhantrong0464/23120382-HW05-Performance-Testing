@@ -1,0 +1,20 @@
+diff --git a/backend/database.js b/backend/database.js
+index bd11e99..190aa48 100644
+--- a/backend/database.js
++++ b/backend/database.js
+@@ -12,6 +12,15 @@ const db = new sqlite3.Database(dbPath, (err) => {
+ 
+ function initDatabase() {
+     db.serialize(() => {
++        // [HW05 P4.5 - thi nghiem] Chi bat khi SQLITE_WAL=1. Mac dinh dat lai journal DELETE
++        // (che do WAL duoc luu trong file DB, neu khong dat lai thi lan chay "goc" sau do van la WAL).
++        if (process.env.SQLITE_WAL === '1') {
++            db.run('PRAGMA journal_mode = WAL');
++            db.run('PRAGMA synchronous = NORMAL');
++            console.log('[P4.5] SQLite journal_mode=WAL, synchronous=NORMAL');
++        } else {
++            db.run('PRAGMA journal_mode = DELETE');
++        }
+         db.run('DROP TABLE IF EXISTS coupon_usage');
+         db.run('DROP TABLE IF EXISTS coupons');
+         db.run('DROP TABLE IF EXISTS users');
