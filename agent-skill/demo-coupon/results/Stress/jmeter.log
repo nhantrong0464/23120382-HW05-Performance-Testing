@@ -1,0 +1,1058 @@
+2026-11-29 16:38:22,154 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-11-29 16:38:22,170 INFO o.a.j.JMeter: Loading user properties from: D:\tools\apache-jmeter-5.6.3\bin\user.properties
+2026-11-29 16:38:22,170 INFO o.a.j.JMeter: Loading system properties from: D:\tools\apache-jmeter-5.6.3\bin\system.properties
+2026-11-29 16:38:22,170 INFO o.a.j.JMeter: Loading additional properties from: skill_run.properties
+2026-11-29 16:38:22,176 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-11-29 16:38:22,176 INFO o.a.j.JMeter: Version 5.6.3
+2026-11-29 16:38:22,176 INFO o.a.j.JMeter: java.version=17.0.18
+2026-11-29 16:38:22,176 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-11-29 16:38:22,176 INFO o.a.j.JMeter: os.name=Windows 11
+2026-11-29 16:38:22,176 INFO o.a.j.JMeter: os.arch=amd64
+2026-11-29 16:38:22,176 INFO o.a.j.JMeter: os.version=10.0
+2026-11-29 16:38:22,176 INFO o.a.j.JMeter: file.encoding=Cp1252
+2026-11-29 16:38:22,176 INFO o.a.j.JMeter: java.awt.headless=true
+2026-11-29 16:38:22,176 INFO o.a.j.JMeter: Max memory     =1610612736
+2026-11-29 16:38:22,176 INFO o.a.j.JMeter: Available Processors =16
+2026-11-29 16:38:22,190 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-11-29 16:38:22,190 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-11-29 16:38:22,190 INFO o.a.j.JMeter: JMeterHome=D:\tools\apache-jmeter-5.6.3
+2026-11-29 16:38:22,190 INFO o.a.j.JMeter: user.dir  =D:\Ki?m th? ph?n m?m\HW5\agent-skill\demo-coupon\test-plans
+2026-11-29 16:38:22,190 INFO o.a.j.JMeter: PWD       =D:\Ki?m th? ph?n m?m\HW5\agent-skill\demo-coupon\test-plans
+2026-11-29 16:38:22,191 INFO o.a.j.JMeter: IP: 192.168.168.250 Name: DESKTOP-H61AH5R FullName: DESKTOP-H61AH5R
+2026-11-29 16:38:22,200 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'D:\Ki?m th? ph?n m?m\HW5\agent-skill\demo-coupon\test-plans\..\results\Stress\html-report'
+2026-11-29 16:38:22,200 INFO o.a.j.s.FileServer: Default base='D:\Ki?m th? ph?n m?m\HW5\agent-skill\demo-coupon\test-plans'
+2026-11-29 16:38:22,204 INFO o.a.j.s.FileServer: Set new base='D:\Ki?m th? ph?n m?m\HW5\agent-skill\demo-coupon\test-plans'
+2026-11-29 16:38:22,393 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-29 16:38:22,418 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-29 16:38:22,418 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-29 16:38:22,423 INFO o.a.j.s.SaveService: Loading file: 23120382_Stress_20261129.jmx
+2026-11-29 16:38:22,511 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 16:38:22,511 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 16:38:22,511 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 16:38:22,511 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 16:38:22,512 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-29 16:38:22,512 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-29 16:38:22,549 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-11-29 16:38:22,553 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-11-29 16:38:22,553 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: ..\results\Stress\23120382_Stress_20261129.jtl
+2026-11-29 16:38:22,553 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: D:\tools\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-11-29 16:38:22,554 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-11-29 16:38:22,556 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-11-29 16:38:22,558 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-11-29 16:38:22,558 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-11-29 16:38:22,558 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-11-29 16:38:22,558 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-11-29 16:38:22,558 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-11-29 16:38:22,559 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-11-29 16:38:22,559 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-11-29 16:38:22,559 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-11-29 16:38:22,561 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 16:38:22,561 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 16:38:22,561 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 16:38:22,561 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 16:38:22,562 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 16:38:22,562 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 16:38:22,562 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 16:38:22,562 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 16:38:22,562 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 16:38:22,562 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 16:38:22,563 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-11-29 16:38:22,563 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-11-29 16:38:22,563 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-11-29 16:38:22,563 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-11-29 16:38:22,563 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-11-29 16:38:22,563 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-11-29 16:38:22,571 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-29 16:38:22,571 INFO o.a.j.s.SampleEvent: List of sample_variables: [email, case]
+2026-11-29 16:38:22,572 INFO o.a.j.s.SampleEvent: List of sample_variables: [email, case]
+2026-11-29 16:38:22,576 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-11-29 16:38:22,576 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-11-29 16:38:22,599 INFO o.a.j.r.ClassFinder: Will scan jar D:\tools\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-1.6.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-11-29 16:38:22,658 INFO o.a.j.r.ClassFinder: Will scan jar D:\tools\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-casutg-2.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-11-29 16:38:22,832 INFO o.a.j.JMeter: Running test (1795945102831)
+2026-11-29 16:38:22,852 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : TG_Coupon_Stress (Concurrency, 5 bac den 300)
+2026-11-29 16:38:22,852 INFO o.a.j.e.StandardJMeterEngine: Starting 300 threads for group TG_Coupon_Stress (Concurrency, 5 bac den 300).
+2026-11-29 16:38:22,852 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-29 16:38:22,853 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-29 16:38:22,853 INFO c.b.j.t.c.ConcurrencyThreadStarter: Start supplying threads
+2026-11-29 16:38:22,857 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-11-29 16:38:22,857 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-11-29 16:38:22,858 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-11-29 16:38:22,858 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-11-29 16:38:22,871 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-4
+2026-11-29 16:38:22,871 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-2
+2026-11-29 16:38:22,873 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-8
+2026-11-29 16:38:22,873 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-6
+2026-11-29 16:38:22,873 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-1
+2026-11-29 16:38:22,873 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-11
+2026-11-29 16:38:22,873 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-12
+2026-11-29 16:38:22,873 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-3
+2026-11-29 16:38:22,873 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-7
+2026-11-29 16:38:22,873 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-9
+2026-11-29 16:38:22,873 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-5
+2026-11-29 16:38:22,873 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-10
+2026-11-29 16:38:22,873 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-13
+2026-11-29 16:38:22,877 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-14
+2026-11-29 16:38:22,878 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-15
+2026-11-29 16:38:22,878 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-16
+2026-11-29 16:38:22,878 INFO o.a.j.s.FileServer: Stored: ../data/coupon_cases.csv
+2026-11-29 16:38:22,879 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-17
+2026-11-29 16:38:22,880 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-18
+2026-11-29 16:38:22,880 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-19
+2026-11-29 16:38:22,881 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-20
+2026-11-29 16:38:22,881 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-21
+2026-11-29 16:38:22,883 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-22
+2026-11-29 16:38:22,883 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-23
+2026-11-29 16:38:22,884 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-24
+2026-11-29 16:38:22,885 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-25
+2026-11-29 16:38:22,887 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-27
+2026-11-29 16:38:22,887 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-26
+2026-11-29 16:38:22,887 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-28
+2026-11-29 16:38:22,888 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-29
+2026-11-29 16:38:22,889 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-30
+2026-11-29 16:38:22,889 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-31
+2026-11-29 16:38:22,890 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-32
+2026-11-29 16:38:22,891 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-33
+2026-11-29 16:38:22,895 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-34
+2026-11-29 16:38:22,896 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-35
+2026-11-29 16:38:22,897 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-36
+2026-11-29 16:38:22,898 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-37
+2026-11-29 16:38:22,898 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-38
+2026-11-29 16:38:22,899 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-39
+2026-11-29 16:38:22,900 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-40
+2026-11-29 16:38:22,900 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-41
+2026-11-29 16:38:22,900 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-42
+2026-11-29 16:38:22,901 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-43
+2026-11-29 16:38:22,901 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-44
+2026-11-29 16:38:22,902 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-45
+2026-11-29 16:38:22,902 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-46
+2026-11-29 16:38:22,903 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-47
+2026-11-29 16:38:22,904 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-48
+2026-11-29 16:38:22,904 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-49
+2026-11-29 16:38:22,905 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-50
+2026-11-29 16:38:22,905 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-51
+2026-11-29 16:38:22,906 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-52
+2026-11-29 16:38:22,906 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-53
+2026-11-29 16:38:22,907 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-54
+2026-11-29 16:38:22,907 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-55
+2026-11-29 16:38:22,909 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-56
+2026-11-29 16:38:22,909 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-57
+2026-11-29 16:38:22,910 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-58
+2026-11-29 16:38:22,910 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-59
+2026-11-29 16:38:22,910 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-60
+2026-11-29 16:38:22,922 INFO o.a.j.s.FileServer: Stored: ../data/users.csv
+2026-11-29 16:38:23,548 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = DESKTOP-H61AH5R
+2026-11-29 16:38:23,553 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-11-29 16:38:26,521 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2026-11-29 16:38:26,521 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2026-11-29 16:38:30,010 INFO o.a.j.r.Summariser: summary +    455 in 00:00:07 =   63.4/s Avg:     3 Min:     1 Max:    29 Err:    35 (7.69%) Active: 60 Started: 60 Finished: 0
+2026-11-29 16:39:00,009 INFO o.a.j.r.Summariser: summary +   2172 in 00:00:30 =   72.4/s Avg:     2 Min:     0 Max:    45 Err:   190 (8.75%) Active: 60 Started: 60 Finished: 0
+2026-11-29 16:39:00,009 INFO o.a.j.r.Summariser: summary =   2627 in 00:00:37 =   70.7/s Avg:     2 Min:     0 Max:    45 Err:   225 (8.56%)
+2026-11-29 16:39:22,966 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-61
+2026-11-29 16:39:22,966 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-62
+2026-11-29 16:39:22,966 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-63
+2026-11-29 16:39:22,967 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-64
+2026-11-29 16:39:22,967 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-65
+2026-11-29 16:39:22,967 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-66
+2026-11-29 16:39:22,967 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-67
+2026-11-29 16:39:22,969 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-68
+2026-11-29 16:39:22,969 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-69
+2026-11-29 16:39:22,969 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-70
+2026-11-29 16:39:22,969 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-71
+2026-11-29 16:39:22,969 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-72
+2026-11-29 16:39:22,969 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-73
+2026-11-29 16:39:22,970 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-74
+2026-11-29 16:39:22,970 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-75
+2026-11-29 16:39:22,970 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-76
+2026-11-29 16:39:22,970 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-77
+2026-11-29 16:39:22,970 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-78
+2026-11-29 16:39:22,971 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-79
+2026-11-29 16:39:22,971 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-80
+2026-11-29 16:39:22,971 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-81
+2026-11-29 16:39:22,971 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-82
+2026-11-29 16:39:22,971 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-83
+2026-11-29 16:39:22,972 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-84
+2026-11-29 16:39:22,972 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-85
+2026-11-29 16:39:22,972 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-86
+2026-11-29 16:39:22,972 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-87
+2026-11-29 16:39:22,973 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-88
+2026-11-29 16:39:22,973 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-89
+2026-11-29 16:39:22,973 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-90
+2026-11-29 16:39:22,973 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-91
+2026-11-29 16:39:22,973 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-92
+2026-11-29 16:39:22,975 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-93
+2026-11-29 16:39:22,975 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-94
+2026-11-29 16:39:22,975 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-95
+2026-11-29 16:39:22,975 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-96
+2026-11-29 16:39:22,976 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-97
+2026-11-29 16:39:22,976 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-98
+2026-11-29 16:39:22,976 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-99
+2026-11-29 16:39:22,976 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-100
+2026-11-29 16:39:22,976 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-101
+2026-11-29 16:39:22,977 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-102
+2026-11-29 16:39:22,977 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-103
+2026-11-29 16:39:22,977 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-104
+2026-11-29 16:39:22,977 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-105
+2026-11-29 16:39:22,978 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-106
+2026-11-29 16:39:22,978 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-107
+2026-11-29 16:39:22,978 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-108
+2026-11-29 16:39:22,978 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-109
+2026-11-29 16:39:22,978 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-110
+2026-11-29 16:39:22,980 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-111
+2026-11-29 16:39:22,980 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-112
+2026-11-29 16:39:22,980 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-113
+2026-11-29 16:39:22,981 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-114
+2026-11-29 16:39:22,982 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-115
+2026-11-29 16:39:22,982 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-116
+2026-11-29 16:39:22,983 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-117
+2026-11-29 16:39:22,985 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-118
+2026-11-29 16:39:22,986 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-119
+2026-11-29 16:39:22,988 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-120
+2026-11-29 16:39:30,017 INFO o.a.j.r.Summariser: summary +   2679 in 00:00:30 =   89.3/s Avg:     2 Min:     0 Max:    44 Err:   235 (8.77%) Active: 120 Started: 120 Finished: 0
+2026-11-29 16:39:30,018 INFO o.a.j.r.Summariser: summary =   5306 in 00:01:07 =   79.0/s Avg:     2 Min:     0 Max:    45 Err:   460 (8.67%)
+2026-11-29 16:40:00,000 INFO o.a.j.r.Summariser: summary +   4360 in 00:00:30 =  145.4/s Avg:     2 Min:     0 Max:   159 Err:   379 (8.69%) Active: 120 Started: 120 Finished: 0
+2026-11-29 16:40:00,000 INFO o.a.j.r.Summariser: summary =   9666 in 00:01:37 =   99.5/s Avg:     2 Min:     0 Max:   159 Err:   839 (8.68%)
+2026-11-29 16:40:23,054 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-121
+2026-11-29 16:40:23,055 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-122
+2026-11-29 16:40:23,055 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-123
+2026-11-29 16:40:23,055 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-124
+2026-11-29 16:40:23,055 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-125
+2026-11-29 16:40:23,055 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-126
+2026-11-29 16:40:23,055 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-127
+2026-11-29 16:40:23,055 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-128
+2026-11-29 16:40:23,057 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-129
+2026-11-29 16:40:23,057 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-130
+2026-11-29 16:40:23,057 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-131
+2026-11-29 16:40:23,057 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-132
+2026-11-29 16:40:23,057 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-133
+2026-11-29 16:40:23,057 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-134
+2026-11-29 16:40:23,057 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-135
+2026-11-29 16:40:23,057 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-136
+2026-11-29 16:40:23,058 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-137
+2026-11-29 16:40:23,058 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-138
+2026-11-29 16:40:23,058 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-139
+2026-11-29 16:40:23,058 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-140
+2026-11-29 16:40:23,058 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-141
+2026-11-29 16:40:23,058 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-142
+2026-11-29 16:40:23,059 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-143
+2026-11-29 16:40:23,059 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-144
+2026-11-29 16:40:23,059 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-145
+2026-11-29 16:40:23,059 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-146
+2026-11-29 16:40:23,059 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-147
+2026-11-29 16:40:23,059 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-148
+2026-11-29 16:40:23,059 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-149
+2026-11-29 16:40:23,059 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-150
+2026-11-29 16:40:23,059 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-151
+2026-11-29 16:40:23,059 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-152
+2026-11-29 16:40:23,059 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-153
+2026-11-29 16:40:23,059 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-154
+2026-11-29 16:40:23,061 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-155
+2026-11-29 16:40:23,061 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-156
+2026-11-29 16:40:23,061 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-157
+2026-11-29 16:40:23,061 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-158
+2026-11-29 16:40:23,061 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-159
+2026-11-29 16:40:23,061 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-160
+2026-11-29 16:40:23,061 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-161
+2026-11-29 16:40:23,062 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-162
+2026-11-29 16:40:23,062 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-163
+2026-11-29 16:40:23,062 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-164
+2026-11-29 16:40:23,062 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-165
+2026-11-29 16:40:23,062 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-166
+2026-11-29 16:40:23,062 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-167
+2026-11-29 16:40:23,062 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-168
+2026-11-29 16:40:23,062 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-169
+2026-11-29 16:40:23,063 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-170
+2026-11-29 16:40:23,063 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-171
+2026-11-29 16:40:23,063 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-172
+2026-11-29 16:40:23,063 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-173
+2026-11-29 16:40:23,063 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-174
+2026-11-29 16:40:23,063 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-175
+2026-11-29 16:40:23,063 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-176
+2026-11-29 16:40:23,064 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-177
+2026-11-29 16:40:23,064 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-178
+2026-11-29 16:40:23,064 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-179
+2026-11-29 16:40:23,064 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-180
+2026-11-29 16:40:30,002 INFO o.a.j.r.Summariser: summary +   4809 in 00:00:30 =  160.3/s Avg:     1 Min:     0 Max:    48 Err:   426 (8.86%) Active: 180 Started: 180 Finished: 0
+2026-11-29 16:40:30,002 INFO o.a.j.r.Summariser: summary =  14475 in 00:02:07 =  113.8/s Avg:     2 Min:     0 Max:   159 Err:  1265 (8.74%)
+2026-11-29 16:41:00,008 INFO o.a.j.r.Summariser: summary +   6546 in 00:00:30 =  218.2/s Avg:     1 Min:     0 Max:    37 Err:   572 (8.74%) Active: 180 Started: 180 Finished: 0
+2026-11-29 16:41:00,008 INFO o.a.j.r.Summariser: summary =  21021 in 00:02:37 =  133.7/s Avg:     2 Min:     0 Max:   159 Err:  1837 (8.74%)
+2026-11-29 16:41:23,122 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-181
+2026-11-29 16:41:23,122 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-183
+2026-11-29 16:41:23,122 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-182
+2026-11-29 16:41:23,122 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-184
+2026-11-29 16:41:23,122 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-185
+2026-11-29 16:41:23,123 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-186
+2026-11-29 16:41:23,123 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-187
+2026-11-29 16:41:23,123 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-188
+2026-11-29 16:41:23,123 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-189
+2026-11-29 16:41:23,123 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-190
+2026-11-29 16:41:23,123 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-191
+2026-11-29 16:41:23,124 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-192
+2026-11-29 16:41:23,124 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-193
+2026-11-29 16:41:23,124 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-194
+2026-11-29 16:41:23,124 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-195
+2026-11-29 16:41:23,124 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-196
+2026-11-29 16:41:23,125 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-197
+2026-11-29 16:41:23,125 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-198
+2026-11-29 16:41:23,125 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-199
+2026-11-29 16:41:23,125 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-200
+2026-11-29 16:41:23,125 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-201
+2026-11-29 16:41:23,125 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-202
+2026-11-29 16:41:23,126 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-203
+2026-11-29 16:41:23,126 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-204
+2026-11-29 16:41:23,126 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-205
+2026-11-29 16:41:23,126 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-206
+2026-11-29 16:41:23,126 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-207
+2026-11-29 16:41:23,126 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-208
+2026-11-29 16:41:23,127 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-209
+2026-11-29 16:41:23,127 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-210
+2026-11-29 16:41:23,127 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-211
+2026-11-29 16:41:23,127 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-212
+2026-11-29 16:41:23,129 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-213
+2026-11-29 16:41:23,129 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-214
+2026-11-29 16:41:23,129 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-215
+2026-11-29 16:41:23,129 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-216
+2026-11-29 16:41:23,129 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-217
+2026-11-29 16:41:23,130 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-218
+2026-11-29 16:41:23,130 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-219
+2026-11-29 16:41:23,130 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-220
+2026-11-29 16:41:23,130 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-221
+2026-11-29 16:41:23,130 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-222
+2026-11-29 16:41:23,130 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-223
+2026-11-29 16:41:23,130 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-224
+2026-11-29 16:41:23,131 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-225
+2026-11-29 16:41:23,131 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-226
+2026-11-29 16:41:23,131 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-227
+2026-11-29 16:41:23,131 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-228
+2026-11-29 16:41:23,131 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-229
+2026-11-29 16:41:23,131 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-230
+2026-11-29 16:41:23,132 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-231
+2026-11-29 16:41:23,132 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-232
+2026-11-29 16:41:23,132 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-233
+2026-11-29 16:41:23,132 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-234
+2026-11-29 16:41:23,132 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-235
+2026-11-29 16:41:23,132 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-236
+2026-11-29 16:41:23,132 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-237
+2026-11-29 16:41:23,132 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-238
+2026-11-29 16:41:23,132 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-239
+2026-11-29 16:41:23,132 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-240
+2026-11-29 16:41:30,000 INFO o.a.j.r.Summariser: summary +   6990 in 00:00:30 =  233.1/s Avg:     1 Min:     0 Max:    31 Err:   618 (8.84%) Active: 240 Started: 240 Finished: 0
+2026-11-29 16:41:30,000 INFO o.a.j.r.Summariser: summary =  28011 in 00:03:07 =  149.7/s Avg:     2 Min:     0 Max:   159 Err:  2455 (8.76%)
+2026-11-29 16:42:00,003 INFO o.a.j.r.Summariser: summary +   8738 in 00:00:30 =  291.2/s Avg:     2 Min:     0 Max:   102 Err:   764 (8.74%) Active: 240 Started: 240 Finished: 0
+2026-11-29 16:42:00,003 INFO o.a.j.r.Summariser: summary =  36749 in 00:03:37 =  169.2/s Avg:     2 Min:     0 Max:   159 Err:  3219 (8.76%)
+2026-11-29 16:42:23,293 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-241
+2026-11-29 16:42:23,293 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-242
+2026-11-29 16:42:23,294 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-243
+2026-11-29 16:42:23,294 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-244
+2026-11-29 16:42:23,294 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-245
+2026-11-29 16:42:23,294 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-246
+2026-11-29 16:42:23,294 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-247
+2026-11-29 16:42:23,295 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-248
+2026-11-29 16:42:23,295 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-249
+2026-11-29 16:42:23,295 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-250
+2026-11-29 16:42:23,295 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-251
+2026-11-29 16:42:23,296 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-252
+2026-11-29 16:42:23,296 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-253
+2026-11-29 16:42:23,296 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-254
+2026-11-29 16:42:23,296 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-255
+2026-11-29 16:42:23,296 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-256
+2026-11-29 16:42:23,297 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-257
+2026-11-29 16:42:23,297 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-258
+2026-11-29 16:42:23,297 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-259
+2026-11-29 16:42:23,297 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-260
+2026-11-29 16:42:23,298 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-261
+2026-11-29 16:42:23,298 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-262
+2026-11-29 16:42:23,298 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-263
+2026-11-29 16:42:23,298 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-264
+2026-11-29 16:42:23,299 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-265
+2026-11-29 16:42:23,299 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-266
+2026-11-29 16:42:23,299 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-267
+2026-11-29 16:42:23,299 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-268
+2026-11-29 16:42:23,300 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-269
+2026-11-29 16:42:23,300 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-270
+2026-11-29 16:42:23,300 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-271
+2026-11-29 16:42:23,300 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-272
+2026-11-29 16:42:23,300 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-273
+2026-11-29 16:42:23,301 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-274
+2026-11-29 16:42:23,301 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-275
+2026-11-29 16:42:23,302 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-276
+2026-11-29 16:42:23,302 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-277
+2026-11-29 16:42:23,302 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-278
+2026-11-29 16:42:23,302 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-279
+2026-11-29 16:42:23,302 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-280
+2026-11-29 16:42:23,302 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-281
+2026-11-29 16:42:23,302 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-282
+2026-11-29 16:42:23,302 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-283
+2026-11-29 16:42:23,303 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-284
+2026-11-29 16:42:23,303 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-285
+2026-11-29 16:42:23,303 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-286
+2026-11-29 16:42:23,303 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-287
+2026-11-29 16:42:23,303 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-288
+2026-11-29 16:42:23,304 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-289
+2026-11-29 16:42:23,304 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-290
+2026-11-29 16:42:23,304 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-291
+2026-11-29 16:42:23,304 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-292
+2026-11-29 16:42:23,305 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-293
+2026-11-29 16:42:23,305 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-294
+2026-11-29 16:42:23,305 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-295
+2026-11-29 16:42:23,306 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-296
+2026-11-29 16:42:23,306 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-297
+2026-11-29 16:42:23,306 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-298
+2026-11-29 16:42:23,306 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-299
+2026-11-29 16:42:23,306 INFO o.a.j.t.JMeterThread: Thread started: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-300
+2026-11-29 16:42:30,004 INFO o.a.j.r.Summariser: summary +   9131 in 00:00:30 =  304.3/s Avg:     3 Min:     0 Max:    63 Err:   806 (8.83%) Active: 300 Started: 300 Finished: 0
+2026-11-29 16:42:30,005 INFO o.a.j.r.Summariser: summary =  45880 in 00:04:07 =  185.6/s Avg:     2 Min:     0 Max:   159 Err:  4025 (8.77%)
+2026-11-29 16:43:00,008 INFO o.a.j.r.Summariser: summary +  10871 in 00:00:30 =  362.3/s Avg:     5 Min:     0 Max:    90 Err:   957 (8.80%) Active: 300 Started: 300 Finished: 0
+2026-11-29 16:43:00,008 INFO o.a.j.r.Summariser: summary =  56751 in 00:04:37 =  204.7/s Avg:     2 Min:     0 Max:   159 Err:  4982 (8.78%)
+2026-11-29 16:43:30,010 INFO o.a.j.r.Summariser: summary +  10830 in 00:00:30 =  361.0/s Avg:     3 Min:     0 Max:    93 Err:   950 (8.77%) Active: 300 Started: 300 Finished: 0
+2026-11-29 16:43:30,010 INFO o.a.j.r.Summariser: summary =  67581 in 00:05:07 =  220.0/s Avg:     3 Min:     0 Max:   159 Err:  5932 (8.78%)
+2026-11-29 16:44:00,001 INFO o.a.j.r.Summariser: summary +  10814 in 00:00:30 =  360.6/s Avg:     3 Min:     0 Max:   111 Err:   958 (8.86%) Active: 300 Started: 300 Finished: 0
+2026-11-29 16:44:00,001 INFO o.a.j.r.Summariser: summary =  78395 in 00:05:37 =  232.5/s Avg:     3 Min:     0 Max:   159 Err:  6890 (8.79%)
+2026-11-29 16:44:23,663 INFO c.b.j.t.c.ConcurrencyThreadStarter: Done supplying threads
+2026-11-29 16:44:23,663 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-197
+2026-11-29 16:44:23,663 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-197
+2026-11-29 16:44:23,668 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-151
+2026-11-29 16:44:23,668 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-151
+2026-11-29 16:44:23,668 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-135
+2026-11-29 16:44:23,668 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-135
+2026-11-29 16:44:23,668 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-82
+2026-11-29 16:44:23,668 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-82
+2026-11-29 16:44:23,668 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-217
+2026-11-29 16:44:23,668 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-217
+2026-11-29 16:44:23,679 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-45
+2026-11-29 16:44:23,680 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-45
+2026-11-29 16:44:23,680 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-99
+2026-11-29 16:44:23,680 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-99
+2026-11-29 16:44:23,687 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-271
+2026-11-29 16:44:23,687 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-195
+2026-11-29 16:44:23,687 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-271
+2026-11-29 16:44:23,687 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-195
+2026-11-29 16:44:23,687 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-43
+2026-11-29 16:44:23,687 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-43
+2026-11-29 16:44:23,687 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-201
+2026-11-29 16:44:23,687 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-201
+2026-11-29 16:44:23,687 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-191
+2026-11-29 16:44:23,687 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-191
+2026-11-29 16:44:23,693 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-236
+2026-11-29 16:44:23,693 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-184
+2026-11-29 16:44:23,693 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-236
+2026-11-29 16:44:23,693 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-184
+2026-11-29 16:44:23,697 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-58
+2026-11-29 16:44:23,697 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-58
+2026-11-29 16:44:23,712 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-297
+2026-11-29 16:44:23,712 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-297
+2026-11-29 16:44:23,718 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-100
+2026-11-29 16:44:23,718 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-100
+2026-11-29 16:44:23,718 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-106
+2026-11-29 16:44:23,718 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-106
+2026-11-29 16:44:23,719 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-241
+2026-11-29 16:44:23,719 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-241
+2026-11-29 16:44:23,730 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-166
+2026-11-29 16:44:23,730 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-166
+2026-11-29 16:44:23,733 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-225
+2026-11-29 16:44:23,733 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-225
+2026-11-29 16:44:23,743 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-39
+2026-11-29 16:44:23,743 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-39
+2026-11-29 16:44:23,746 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-7
+2026-11-29 16:44:23,746 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-7
+2026-11-29 16:44:23,752 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-230
+2026-11-29 16:44:23,752 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-230
+2026-11-29 16:44:23,752 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-108
+2026-11-29 16:44:23,752 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-108
+2026-11-29 16:44:23,765 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-55
+2026-11-29 16:44:23,765 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-55
+2026-11-29 16:44:23,788 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-278
+2026-11-29 16:44:23,788 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-278
+2026-11-29 16:44:23,788 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-300
+2026-11-29 16:44:23,788 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-300
+2026-11-29 16:44:23,788 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-198
+2026-11-29 16:44:23,788 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-198
+2026-11-29 16:44:23,788 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-187
+2026-11-29 16:44:23,788 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-187
+2026-11-29 16:44:23,788 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-255
+2026-11-29 16:44:23,788 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-255
+2026-11-29 16:44:23,794 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-86
+2026-11-29 16:44:23,794 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-86
+2026-11-29 16:44:23,821 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-251
+2026-11-29 16:44:23,821 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-104
+2026-11-29 16:44:23,821 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-251
+2026-11-29 16:44:23,821 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-104
+2026-11-29 16:44:23,821 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-186
+2026-11-29 16:44:23,821 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-186
+2026-11-29 16:44:23,821 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-73
+2026-11-29 16:44:23,821 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-73
+2026-11-29 16:44:23,856 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-288
+2026-11-29 16:44:23,856 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-288
+2026-11-29 16:44:23,921 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-122
+2026-11-29 16:44:23,921 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-122
+2026-11-29 16:44:23,923 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-59
+2026-11-29 16:44:23,923 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-59
+2026-11-29 16:44:23,923 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-259
+2026-11-29 16:44:23,923 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-259
+2026-11-29 16:44:23,926 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-46
+2026-11-29 16:44:23,926 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-46
+2026-11-29 16:44:23,926 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-129
+2026-11-29 16:44:23,926 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-129
+2026-11-29 16:44:23,926 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-20
+2026-11-29 16:44:23,926 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-20
+2026-11-29 16:44:23,926 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-62
+2026-11-29 16:44:23,926 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-62
+2026-11-29 16:44:23,926 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-172
+2026-11-29 16:44:23,926 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-172
+2026-11-29 16:44:23,926 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-188
+2026-11-29 16:44:23,928 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-188
+2026-11-29 16:44:23,929 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-128
+2026-11-29 16:44:23,929 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-128
+2026-11-29 16:44:23,929 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-114
+2026-11-29 16:44:23,929 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-114
+2026-11-29 16:44:23,929 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-10
+2026-11-29 16:44:23,929 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-10
+2026-11-29 16:44:23,929 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-152
+2026-11-29 16:44:23,929 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-152
+2026-11-29 16:44:23,930 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-34
+2026-11-29 16:44:23,930 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-34
+2026-11-29 16:44:23,930 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-85
+2026-11-29 16:44:23,930 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-85
+2026-11-29 16:44:23,930 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-28
+2026-11-29 16:44:23,930 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-202
+2026-11-29 16:44:23,930 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-28
+2026-11-29 16:44:23,930 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-202
+2026-11-29 16:44:23,931 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-52
+2026-11-29 16:44:23,931 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-52
+2026-11-29 16:44:23,931 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-233
+2026-11-29 16:44:23,931 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-233
+2026-11-29 16:44:23,931 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-88
+2026-11-29 16:44:23,931 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-88
+2026-11-29 16:44:23,931 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-103
+2026-11-29 16:44:23,931 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-103
+2026-11-29 16:44:23,931 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-95
+2026-11-29 16:44:23,931 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-234
+2026-11-29 16:44:23,931 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-95
+2026-11-29 16:44:23,932 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-234
+2026-11-29 16:44:23,932 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-148
+2026-11-29 16:44:23,932 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-148
+2026-11-29 16:44:23,933 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-47
+2026-11-29 16:44:23,933 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-47
+2026-11-29 16:44:23,933 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-185
+2026-11-29 16:44:23,933 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-44
+2026-11-29 16:44:23,933 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-185
+2026-11-29 16:44:23,933 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-44
+2026-11-29 16:44:23,933 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-212
+2026-11-29 16:44:23,933 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-212
+2026-11-29 16:44:23,933 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-181
+2026-11-29 16:44:23,934 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-181
+2026-11-29 16:44:23,942 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-280
+2026-11-29 16:44:23,942 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-280
+2026-11-29 16:44:23,942 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-119
+2026-11-29 16:44:23,942 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-119
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-6
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-206
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-6
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-206
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-94
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-94
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-250
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-250
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-76
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-76
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-179
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-179
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-245
+2026-11-29 16:44:23,946 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-245
+2026-11-29 16:44:23,951 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-123
+2026-11-29 16:44:23,951 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-123
+2026-11-29 16:44:23,958 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-274
+2026-11-29 16:44:23,958 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-274
+2026-11-29 16:44:23,964 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-90
+2026-11-29 16:44:23,964 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-170
+2026-11-29 16:44:23,964 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-90
+2026-11-29 16:44:23,964 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-170
+2026-11-29 16:44:23,964 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-252
+2026-11-29 16:44:23,964 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-252
+2026-11-29 16:44:23,964 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-176
+2026-11-29 16:44:23,964 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-176
+2026-11-29 16:44:23,964 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-298
+2026-11-29 16:44:23,964 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-298
+2026-11-29 16:44:23,967 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-258
+2026-11-29 16:44:23,967 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-258
+2026-11-29 16:44:23,967 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-89
+2026-11-29 16:44:23,967 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-89
+2026-11-29 16:44:23,971 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-111
+2026-11-29 16:44:23,971 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-196
+2026-11-29 16:44:23,971 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-196
+2026-11-29 16:44:23,971 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-111
+2026-11-29 16:44:23,972 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-183
+2026-11-29 16:44:23,972 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-183
+2026-11-29 16:44:23,973 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-112
+2026-11-29 16:44:23,973 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-112
+2026-11-29 16:44:23,981 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-68
+2026-11-29 16:44:23,981 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-68
+2026-11-29 16:44:23,982 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-60
+2026-11-29 16:44:23,982 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-60
+2026-11-29 16:44:23,983 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-205
+2026-11-29 16:44:23,983 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-64
+2026-11-29 16:44:23,983 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-205
+2026-11-29 16:44:23,983 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-64
+2026-11-29 16:44:23,983 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-199
+2026-11-29 16:44:23,983 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-199
+2026-11-29 16:44:23,995 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-264
+2026-11-29 16:44:23,995 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-240
+2026-11-29 16:44:23,995 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-37
+2026-11-29 16:44:23,995 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-264
+2026-11-29 16:44:23,995 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-37
+2026-11-29 16:44:23,995 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-240
+2026-11-29 16:44:23,995 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-294
+2026-11-29 16:44:23,995 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-294
+2026-11-29 16:44:23,995 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-142
+2026-11-29 16:44:23,995 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-142
+2026-11-29 16:44:24,002 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-38
+2026-11-29 16:44:24,002 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-38
+2026-11-29 16:44:24,002 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-204
+2026-11-29 16:44:24,002 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-204
+2026-11-29 16:44:24,007 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-209
+2026-11-29 16:44:24,007 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-209
+2026-11-29 16:44:24,007 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-131
+2026-11-29 16:44:24,007 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-131
+2026-11-29 16:44:24,022 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-138
+2026-11-29 16:44:24,022 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-138
+2026-11-29 16:44:24,022 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-222
+2026-11-29 16:44:24,022 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-222
+2026-11-29 16:44:24,027 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-153
+2026-11-29 16:44:24,027 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-153
+2026-11-29 16:44:24,027 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-54
+2026-11-29 16:44:24,027 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-24
+2026-11-29 16:44:24,027 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-54
+2026-11-29 16:44:24,027 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-24
+2026-11-29 16:44:24,027 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-289
+2026-11-29 16:44:24,027 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-289
+2026-11-29 16:44:24,027 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-110
+2026-11-29 16:44:24,027 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-110
+2026-11-29 16:44:24,032 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-15
+2026-11-29 16:44:24,032 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-71
+2026-11-29 16:44:24,032 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-15
+2026-11-29 16:44:24,032 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-71
+2026-11-29 16:44:24,032 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-31
+2026-11-29 16:44:24,032 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-31
+2026-11-29 16:44:24,037 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-3
+2026-11-29 16:44:24,037 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-3
+2026-11-29 16:44:24,042 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-156
+2026-11-29 16:44:24,042 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-156
+2026-11-29 16:44:24,043 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-275
+2026-11-29 16:44:24,043 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-275
+2026-11-29 16:44:24,051 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-262
+2026-11-29 16:44:24,051 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-40
+2026-11-29 16:44:24,051 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-262
+2026-11-29 16:44:24,051 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-40
+2026-11-29 16:44:24,055 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-267
+2026-11-29 16:44:24,055 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-267
+2026-11-29 16:44:24,063 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-77
+2026-11-29 16:44:24,063 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-77
+2026-11-29 16:44:24,063 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-80
+2026-11-29 16:44:24,063 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-80
+2026-11-29 16:44:24,071 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-87
+2026-11-29 16:44:24,071 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-87
+2026-11-29 16:44:24,071 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-11
+2026-11-29 16:44:24,071 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-11
+2026-11-29 16:44:24,074 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-161
+2026-11-29 16:44:24,074 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-161
+2026-11-29 16:44:24,074 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-213
+2026-11-29 16:44:24,074 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-213
+2026-11-29 16:44:24,074 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-165
+2026-11-29 16:44:24,074 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-165
+2026-11-29 16:44:24,074 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-246
+2026-11-29 16:44:24,074 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-246
+2026-11-29 16:44:24,080 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-81
+2026-11-29 16:44:24,081 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-81
+2026-11-29 16:44:24,082 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-168
+2026-11-29 16:44:24,082 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-168
+2026-11-29 16:44:24,098 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-249
+2026-11-29 16:44:24,098 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-249
+2026-11-29 16:44:24,112 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-207
+2026-11-29 16:44:24,112 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-207
+2026-11-29 16:44:24,112 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-42
+2026-11-29 16:44:24,112 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-42
+2026-11-29 16:44:24,120 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-127
+2026-11-29 16:44:24,120 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-127
+2026-11-29 16:44:24,132 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-72
+2026-11-29 16:44:24,132 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-72
+2026-11-29 16:44:24,132 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-137
+2026-11-29 16:44:24,132 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-137
+2026-11-29 16:44:24,142 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-145
+2026-11-29 16:44:24,142 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-145
+2026-11-29 16:44:24,147 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-117
+2026-11-29 16:44:24,147 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-117
+2026-11-29 16:44:24,147 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-169
+2026-11-29 16:44:24,147 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-169
+2026-11-29 16:44:24,153 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-180
+2026-11-29 16:44:24,153 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-180
+2026-11-29 16:44:24,153 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-16
+2026-11-29 16:44:24,153 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-16
+2026-11-29 16:44:24,153 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-105
+2026-11-29 16:44:24,153 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-105
+2026-11-29 16:44:24,153 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-182
+2026-11-29 16:44:24,153 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-182
+2026-11-29 16:44:24,163 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-96
+2026-11-29 16:44:24,163 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-96
+2026-11-29 16:44:24,177 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-265
+2026-11-29 16:44:24,177 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-2
+2026-11-29 16:44:24,177 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-265
+2026-11-29 16:44:24,177 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-2
+2026-11-29 16:44:24,177 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-69
+2026-11-29 16:44:24,177 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-69
+2026-11-29 16:44:24,183 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-210
+2026-11-29 16:44:24,183 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-239
+2026-11-29 16:44:24,183 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-210
+2026-11-29 16:44:24,183 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-239
+2026-11-29 16:44:24,183 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-229
+2026-11-29 16:44:24,183 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-229
+2026-11-29 16:44:24,183 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-276
+2026-11-29 16:44:24,183 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-276
+2026-11-29 16:44:24,186 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-18
+2026-11-29 16:44:24,186 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-18
+2026-11-29 16:44:24,187 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-235
+2026-11-29 16:44:24,187 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-235
+2026-11-29 16:44:24,196 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-26
+2026-11-29 16:44:24,196 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-26
+2026-11-29 16:44:24,196 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-51
+2026-11-29 16:44:24,196 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-51
+2026-11-29 16:44:24,222 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-144
+2026-11-29 16:44:24,222 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-144
+2026-11-29 16:44:24,223 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-36
+2026-11-29 16:44:24,223 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-36
+2026-11-29 16:44:24,223 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-243
+2026-11-29 16:44:24,223 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-243
+2026-11-29 16:44:24,225 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-22
+2026-11-29 16:44:24,225 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-284
+2026-11-29 16:44:24,225 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-22
+2026-11-29 16:44:24,225 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-284
+2026-11-29 16:44:24,232 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-160
+2026-11-29 16:44:24,232 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-160
+2026-11-29 16:44:24,232 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-8
+2026-11-29 16:44:24,232 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-66
+2026-11-29 16:44:24,232 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-8
+2026-11-29 16:44:24,232 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-66
+2026-11-29 16:44:24,232 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-29
+2026-11-29 16:44:24,232 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-29
+2026-11-29 16:44:24,238 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-279
+2026-11-29 16:44:24,238 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-279
+2026-11-29 16:44:24,250 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-32
+2026-11-29 16:44:24,251 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-32
+2026-11-29 16:44:24,253 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-139
+2026-11-29 16:44:24,253 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-139
+2026-11-29 16:44:24,256 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-214
+2026-11-29 16:44:24,256 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-214
+2026-11-29 16:44:24,271 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-189
+2026-11-29 16:44:24,271 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-189
+2026-11-29 16:44:24,272 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-1
+2026-11-29 16:44:24,273 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-1
+2026-11-29 16:44:24,276 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-27
+2026-11-29 16:44:24,276 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-27
+2026-11-29 16:44:24,281 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-125
+2026-11-29 16:44:24,281 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-125
+2026-11-29 16:44:24,288 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-256
+2026-11-29 16:44:24,288 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-256
+2026-11-29 16:44:24,288 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-277
+2026-11-29 16:44:24,288 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-277
+2026-11-29 16:44:24,298 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-83
+2026-11-29 16:44:24,298 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-143
+2026-11-29 16:44:24,301 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-93
+2026-11-29 16:44:24,301 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-83
+2026-11-29 16:44:24,301 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-93
+2026-11-29 16:44:24,301 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-143
+2026-11-29 16:44:24,301 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-190
+2026-11-29 16:44:24,301 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-190
+2026-11-29 16:44:24,301 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-126
+2026-11-29 16:44:24,301 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-126
+2026-11-29 16:44:24,302 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-232
+2026-11-29 16:44:24,302 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-232
+2026-11-29 16:44:24,304 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-141
+2026-11-29 16:44:24,304 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-141
+2026-11-29 16:44:24,312 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-253
+2026-11-29 16:44:24,312 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-101
+2026-11-29 16:44:24,312 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-253
+2026-11-29 16:44:24,312 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-102
+2026-11-29 16:44:24,312 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-101
+2026-11-29 16:44:24,312 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-102
+2026-11-29 16:44:24,312 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-208
+2026-11-29 16:44:24,312 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-208
+2026-11-29 16:44:24,312 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-149
+2026-11-29 16:44:24,312 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-149
+2026-11-29 16:44:24,317 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-78
+2026-11-29 16:44:24,317 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-78
+2026-11-29 16:44:24,317 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-242
+2026-11-29 16:44:24,317 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-242
+2026-11-29 16:44:24,323 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-19
+2026-11-29 16:44:24,323 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-19
+2026-11-29 16:44:24,323 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-260
+2026-11-29 16:44:24,323 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-260
+2026-11-29 16:44:24,329 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-163
+2026-11-29 16:44:24,329 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-163
+2026-11-29 16:44:24,347 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-282
+2026-11-29 16:44:24,347 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-282
+2026-11-29 16:44:24,347 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-283
+2026-11-29 16:44:24,347 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-283
+2026-11-29 16:44:24,347 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-56
+2026-11-29 16:44:24,347 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-56
+2026-11-29 16:44:24,353 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-228
+2026-11-29 16:44:24,353 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-228
+2026-11-29 16:44:24,362 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-113
+2026-11-29 16:44:24,362 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-113
+2026-11-29 16:44:24,365 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-290
+2026-11-29 16:44:24,365 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-261
+2026-11-29 16:44:24,365 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-290
+2026-11-29 16:44:24,365 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-219
+2026-11-29 16:44:24,365 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-261
+2026-11-29 16:44:24,365 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-219
+2026-11-29 16:44:24,365 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-177
+2026-11-29 16:44:24,365 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-177
+2026-11-29 16:44:24,365 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-116
+2026-11-29 16:44:24,365 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-116
+2026-11-29 16:44:24,372 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-200
+2026-11-29 16:44:24,372 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-200
+2026-11-29 16:44:24,373 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-79
+2026-11-29 16:44:24,373 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-79
+2026-11-29 16:44:24,377 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-268
+2026-11-29 16:44:24,377 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-268
+2026-11-29 16:44:24,392 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-293
+2026-11-29 16:44:24,392 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-293
+2026-11-29 16:44:24,395 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-162
+2026-11-29 16:44:24,395 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-171
+2026-11-29 16:44:24,395 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-162
+2026-11-29 16:44:24,395 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-171
+2026-11-29 16:44:24,395 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-97
+2026-11-29 16:44:24,395 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-97
+2026-11-29 16:44:24,402 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-121
+2026-11-29 16:44:24,402 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-121
+2026-11-29 16:44:24,402 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-107
+2026-11-29 16:44:24,402 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-107
+2026-11-29 16:44:24,408 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-223
+2026-11-29 16:44:24,408 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-223
+2026-11-29 16:44:24,414 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-247
+2026-11-29 16:44:24,414 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-247
+2026-11-29 16:44:24,421 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-216
+2026-11-29 16:44:24,421 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-216
+2026-11-29 16:44:24,426 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-49
+2026-11-29 16:44:24,426 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-49
+2026-11-29 16:44:24,432 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-295
+2026-11-29 16:44:24,432 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-295
+2026-11-29 16:44:24,438 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-291
+2026-11-29 16:44:24,438 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-291
+2026-11-29 16:44:24,438 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-74
+2026-11-29 16:44:24,438 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-74
+2026-11-29 16:44:24,444 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-124
+2026-11-29 16:44:24,444 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-124
+2026-11-29 16:44:24,456 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-159
+2026-11-29 16:44:24,456 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-159
+2026-11-29 16:44:24,457 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-244
+2026-11-29 16:44:24,457 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-244
+2026-11-29 16:44:24,468 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-23
+2026-11-29 16:44:24,468 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-14
+2026-11-29 16:44:24,468 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-23
+2026-11-29 16:44:24,468 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-14
+2026-11-29 16:44:24,468 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-41
+2026-11-29 16:44:24,468 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-41
+2026-11-29 16:44:24,474 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-65
+2026-11-29 16:44:24,474 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-65
+2026-11-29 16:44:24,474 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-211
+2026-11-29 16:44:24,474 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-211
+2026-11-29 16:44:24,482 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-248
+2026-11-29 16:44:24,482 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-248
+2026-11-29 16:44:24,489 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-173
+2026-11-29 16:44:24,489 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-173
+2026-11-29 16:44:24,489 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-273
+2026-11-29 16:44:24,489 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-273
+2026-11-29 16:44:24,489 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-134
+2026-11-29 16:44:24,489 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-134
+2026-11-29 16:44:24,493 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-193
+2026-11-29 16:44:24,493 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-167
+2026-11-29 16:44:24,493 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-193
+2026-11-29 16:44:24,493 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-167
+2026-11-29 16:44:24,493 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-270
+2026-11-29 16:44:24,493 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-270
+2026-11-29 16:44:24,496 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-231
+2026-11-29 16:44:24,496 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-231
+2026-11-29 16:44:24,499 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-154
+2026-11-29 16:44:24,499 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-154
+2026-11-29 16:44:24,523 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-118
+2026-11-29 16:44:24,523 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-118
+2026-11-29 16:44:24,529 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-30
+2026-11-29 16:44:24,529 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-30
+2026-11-29 16:44:24,532 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-237
+2026-11-29 16:44:24,532 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-237
+2026-11-29 16:44:24,536 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-272
+2026-11-29 16:44:24,536 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-272
+2026-11-29 16:44:24,536 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-257
+2026-11-29 16:44:24,538 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-257
+2026-11-29 16:44:24,538 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-203
+2026-11-29 16:44:24,538 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-203
+2026-11-29 16:44:24,547 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-287
+2026-11-29 16:44:24,547 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-287
+2026-11-29 16:44:24,547 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-61
+2026-11-29 16:44:24,547 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-61
+2026-11-29 16:44:24,571 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-175
+2026-11-29 16:44:24,571 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-175
+2026-11-29 16:44:24,571 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-269
+2026-11-29 16:44:24,571 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-269
+2026-11-29 16:44:24,572 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-9
+2026-11-29 16:44:24,572 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-9
+2026-11-29 16:44:24,579 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-132
+2026-11-29 16:44:24,579 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-281
+2026-11-29 16:44:24,579 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-132
+2026-11-29 16:44:24,579 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-281
+2026-11-29 16:44:24,584 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-92
+2026-11-29 16:44:24,584 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-92
+2026-11-29 16:44:24,592 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-266
+2026-11-29 16:44:24,592 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-266
+2026-11-29 16:44:24,602 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-224
+2026-11-29 16:44:24,602 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-224
+2026-11-29 16:44:24,608 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-53
+2026-11-29 16:44:24,608 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-53
+2026-11-29 16:44:24,626 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-174
+2026-11-29 16:44:24,626 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-174
+2026-11-29 16:44:24,642 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-48
+2026-11-29 16:44:24,642 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-48
+2026-11-29 16:44:24,645 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-70
+2026-11-29 16:44:24,645 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-70
+2026-11-29 16:44:24,645 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-286
+2026-11-29 16:44:24,645 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-286
+2026-11-29 16:44:24,651 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-292
+2026-11-29 16:44:24,651 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-292
+2026-11-29 16:44:24,651 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-238
+2026-11-29 16:44:24,651 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-238
+2026-11-29 16:44:24,653 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-147
+2026-11-29 16:44:24,653 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-147
+2026-11-29 16:44:24,657 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-164
+2026-11-29 16:44:24,657 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-164
+2026-11-29 16:44:24,663 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-155
+2026-11-29 16:44:24,663 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-155
+2026-11-29 16:44:24,663 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-21
+2026-11-29 16:44:24,663 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-21
+2026-11-29 16:44:24,675 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-115
+2026-11-29 16:44:24,675 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-115
+2026-11-29 16:44:24,682 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-133
+2026-11-29 16:44:24,682 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-5
+2026-11-29 16:44:24,682 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-133
+2026-11-29 16:44:24,682 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-5
+2026-11-29 16:44:24,705 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-218
+2026-11-29 16:44:24,705 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-17
+2026-11-29 16:44:24,705 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-218
+2026-11-29 16:44:24,705 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-17
+2026-11-29 16:44:24,712 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-50
+2026-11-29 16:44:24,712 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-50
+2026-11-29 16:44:24,719 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-91
+2026-11-29 16:44:24,719 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-91
+2026-11-29 16:44:24,721 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-136
+2026-11-29 16:44:24,721 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-136
+2026-11-29 16:44:24,723 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-13
+2026-11-29 16:44:24,723 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-13
+2026-11-29 16:44:24,723 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-25
+2026-11-29 16:44:24,723 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-25
+2026-11-29 16:44:24,723 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-146
+2026-11-29 16:44:24,723 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-146
+2026-11-29 16:44:24,723 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-296
+2026-11-29 16:44:24,723 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-296
+2026-11-29 16:44:24,723 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-299
+2026-11-29 16:44:24,723 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-299
+2026-11-29 16:44:24,723 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-158
+2026-11-29 16:44:24,723 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-158
+2026-11-29 16:44:24,742 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-84
+2026-11-29 16:44:24,742 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-84
+2026-11-29 16:44:24,744 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-75
+2026-11-29 16:44:24,744 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-75
+2026-11-29 16:44:24,748 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-33
+2026-11-29 16:44:24,748 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-33
+2026-11-29 16:44:24,761 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-12
+2026-11-29 16:44:24,761 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-12
+2026-11-29 16:44:24,762 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-150
+2026-11-29 16:44:24,762 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-150
+2026-11-29 16:44:24,781 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-120
+2026-11-29 16:44:24,781 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-120
+2026-11-29 16:44:24,796 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-140
+2026-11-29 16:44:24,796 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-140
+2026-11-29 16:44:24,796 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-194
+2026-11-29 16:44:24,796 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-194
+2026-11-29 16:44:24,812 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-109
+2026-11-29 16:44:24,815 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-109
+2026-11-29 16:44:24,815 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-130
+2026-11-29 16:44:24,815 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-130
+2026-11-29 16:44:24,822 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-178
+2026-11-29 16:44:24,822 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-178
+2026-11-29 16:44:24,861 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-157
+2026-11-29 16:44:24,861 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-157
+2026-11-29 16:44:24,906 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-226
+2026-11-29 16:44:24,906 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-4
+2026-11-29 16:44:24,906 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-226
+2026-11-29 16:44:24,906 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-4
+2026-11-29 16:44:24,906 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-220
+2026-11-29 16:44:24,906 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-220
+2026-11-29 16:44:24,906 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-98
+2026-11-29 16:44:24,906 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-98
+2026-11-29 16:44:24,906 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-57
+2026-11-29 16:44:24,906 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-57
+2026-11-29 16:44:24,911 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-285
+2026-11-29 16:44:24,911 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-285
+2026-11-29 16:44:24,917 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-254
+2026-11-29 16:44:24,917 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-254
+2026-11-29 16:44:24,917 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-67
+2026-11-29 16:44:24,917 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-67
+2026-11-29 16:44:24,924 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-192
+2026-11-29 16:44:24,924 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-192
+2026-11-29 16:44:24,965 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-221
+2026-11-29 16:44:24,965 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-221
+2026-11-29 16:44:24,982 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-63
+2026-11-29 16:44:24,982 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-63
+2026-11-29 16:44:24,998 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-227
+2026-11-29 16:44:24,998 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-227
+2026-11-29 16:44:25,003 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-215
+2026-11-29 16:44:25,003 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-215
+2026-11-29 16:44:25,027 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-263
+2026-11-29 16:44:25,027 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-263
+2026-11-29 16:44:25,062 INFO o.a.j.t.JMeterThread: Thread is done: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-35
+2026-11-29 16:44:25,063 INFO o.a.j.t.JMeterThread: Thread finished: TG_Coupon_Stress (Concurrency, 5 bac den 300)-ThreadStarter 1-35
+2026-11-29 16:44:25,063 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-29 16:44:25,063 INFO o.a.j.s.FileServer: Close: ../data/coupon_cases.csv
+2026-11-29 16:44:25,063 INFO o.a.j.s.FileServer: Close: ../data/users.csv
+2026-11-29 16:44:25,071 INFO o.a.j.r.Summariser: summary +   8806 in 00:00:25 =  351.3/s Avg:     6 Min:     0 Max:   297 Err:   786 (8.93%) Active: 0 Started: 300 Finished: 300
+2026-11-29 16:44:25,071 INFO o.a.j.r.Summariser: summary =  87201 in 00:06:02 =  240.7/s Avg:     3 Min:     0 Max:   297 Err:  7676 (8.80%)
+2026-11-29 16:44:25,071 INFO o.a.j.JMeter: Generating Dashboard
+2026-11-29 16:44:25,071 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-11-29 16:44:25,093 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-11-29 16:44:26,703 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-11-29 16:44:26,703 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-11-29 16:44:26,709 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-11-29 16:44:26,709 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-11-29 16:44:26,733 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-11-29 16:44:26,733 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-11-29 16:44:26,733 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-11-29 16:44:26,733 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-11-29 16:44:27,213 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-11-29 16:44:27,221 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-11-29 16:44:27,221 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-11-29 16:44:27,222 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-11-29 16:44:27,449 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-11-29 16:44:27,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 610407 samples
+2026-11-29 16:44:27,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-11-29 16:44:27,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-11-29 16:44:27,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-11-29 16:44:27,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-11-29 16:44:27,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-11-29 16:44:27,452 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-11-29 16:44:27,453 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-11-29 16:44:27,456 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-11-29 16:44:27,456 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-11-29 16:44:27,456 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-11-29 16:44:27,456 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 1308015 samples
+2026-11-29 16:44:27,456 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 261603 samples
+2026-11-29 16:44:27,456 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 87201 samples
+2026-11-29 16:44:27,456 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 87201 samples produced in 2s 334 ms on channel 0
+2026-11-29 16:44:27,456 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-11-29 16:44:27,528 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2026-11-29 16:44:27,528 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-11-29 16:44:27,529 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-11-29 16:44:27,529 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-11-29 16:44:27,529 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to D:\Ki?m th? ph?n m?m\HW5\agent-skill\demo-coupon\test-plans\..\results\Stress\html-report\statistics.json
+2026-11-29 16:44:27,553 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-11-29 16:44:27,559 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: D:\Ki?m th? ph?n m?m\HW5\agent-skill\demo-coupon\test-plans\..\results\Stress\html-report
+2026-11-29 16:44:27,650 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: D:\Ki?m th? ph?n m?m\HW5\agent-skill\demo-coupon\test-plans\..\results\Stress\html-report, creating folder structure
+2026-11-29 16:44:27,652 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'D:\tools\apache-jmeter-5.6.3\bin\report-template' to 'D:\Ki?m th? ph?n m?m\HW5\agent-skill\demo-coupon\test-plans\..\results\Stress\html-report', got message: D:\Ki?m th? ph?n m?m\HW5\agent-skill\demo-coupon\test-plans\..\results\Stress\html-report, found non empty folder with following content [D:\Ki?m th? ph?n m?m\HW5\agent-skill\demo-coupon\test-plans\..\results\Stress\html-report\statistics.json], will be ignored
+2026-11-29 16:44:27,947 INFO o.a.j.JMeter: Dashboard generated

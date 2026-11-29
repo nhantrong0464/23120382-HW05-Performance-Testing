@@ -1,0 +1,42 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect,"email","case"
+1795944847588,25,01_Login,200,OK,TG_Coupon_Load 1-3,text,true,,647,261,3,3,http://localhost:3000/api/login,24,0,18,cpn_u003@eshop.test,percent_ok
+1795944847588,25,01_Login,200,OK,TG_Coupon_Load 1-1,text,true,,647,261,3,3,http://localhost:3000/api/login,24,0,18,cpn_u001@eshop.test,fixed_ok
+1795944848210,4,01_Login,200,OK,TG_Coupon_Load 1-2,text,true,,647,261,3,3,http://localhost:3000/api/login,4,0,1,cpn_u002@eshop.test,vip_ok
+1795944849020,3,02_List_Coupons,200,OK,TG_Coupon_Load 1-3,text,true,,874,343,3,3,http://localhost:3000/api/coupons,3,0,0,cpn_u003@eshop.test,percent_ok
+1795944849189,2,02_List_Coupons,200,OK,TG_Coupon_Load 1-1,text,true,,874,343,3,3,http://localhost:3000/api/coupons,2,0,0,cpn_u001@eshop.test,fixed_ok
+1795944849511,2,02_List_Coupons,200,OK,TG_Coupon_Load 1-2,text,true,,874,343,3,3,http://localhost:3000/api/coupons,2,0,0,cpn_u002@eshop.test,vip_ok
+1795944850540,21,03_Apply_Coupon,200,OK,TG_Coupon_Load 1-1,text,true,,399,251,3,3,http://localhost:3000/api/apply-coupon,21,0,0,cpn_u001@eshop.test,fixed_ok
+1795944850629,2,03_Apply_Coupon,200,OK,TG_Coupon_Load 1-2,text,true,,401,251,3,3,http://localhost:3000/api/apply-coupon,2,0,0,cpn_u002@eshop.test,vip_ok
+1795944851262,5,04_Record_Usage,200,OK,TG_Coupon_Load 1-2,text,true,,295,384,3,3,http://localhost:3000/api/coupon-usage,5,0,0,cpn_u002@eshop.test,vip_ok
+1795944851262,7,04_Record_Usage,200,OK,TG_Coupon_Load 1-1,text,true,,295,384,3,3,http://localhost:3000/api/coupon-usage,6,0,0,cpn_u001@eshop.test,fixed_ok
+1795944851769,3,03_Apply_Coupon,200,OK,TG_Coupon_Load 1-3,text,false,BUSINESS: case=percent_ok code=SAVE10 total=500000 discount=-4500000 final=5000000,396,251,3,3,http://localhost:3000/api/apply-coupon,3,0,0,cpn_u003@eshop.test,percent_ok
+1795944851777,4,04_Record_Usage,200,OK,TG_Coupon_Load 1-3,text,true,,295,384,3,3,http://localhost:3000/api/coupon-usage,4,0,0,cpn_u003@eshop.test,percent_ok
+1795944853574,3,02_List_Coupons,200,OK,TG_Coupon_Load 1-2,text,true,,874,343,3,3,http://localhost:3000/api/coupons,3,0,0,cpn_u002@eshop.test,below_min
+1795944854127,2,02_List_Coupons,200,OK,TG_Coupon_Load 1-1,text,true,,874,343,3,3,http://localhost:3000/api/coupons,2,0,0,cpn_u001@eshop.test,expired
+1795944854269,3,02_List_Coupons,200,OK,TG_Coupon_Load 1-3,text,true,,874,343,3,3,http://localhost:3000/api/coupons,2,0,0,cpn_u003@eshop.test,unknown_code
+1795944855145,3,03_Apply_Coupon,400,Bad Request,TG_Coupon_Load 1-2,text,true,,374,251,3,3,http://localhost:3000/api/apply-coupon,3,0,0,cpn_u002@eshop.test,below_min
+1795944856152,2,03_Apply_Coupon,404,Not Found,TG_Coupon_Load 1-3,text,true,,353,251,3,3,http://localhost:3000/api/apply-coupon,2,0,0,cpn_u003@eshop.test,unknown_code
+1795944856402,2,03_Apply_Coupon,400,Bad Request,TG_Coupon_Load 1-1,text,true,,320,252,3,3,http://localhost:3000/api/apply-coupon,2,0,0,cpn_u001@eshop.test,expired
+1795944857719,2,02_List_Coupons,200,OK,TG_Coupon_Load 1-2,text,true,,874,343,3,3,http://localhost:3000/api/coupons,2,0,0,cpn_u002@eshop.test,boundary_eq_min
+1795944858357,2,02_List_Coupons,200,OK,TG_Coupon_Load 1-3,text,true,,874,343,3,3,http://localhost:3000/api/coupons,2,0,0,cpn_u003@eshop.test,fixed_ok_2
+1795944859369,1,02_List_Coupons,200,OK,TG_Coupon_Load 1-1,text,true,,874,343,3,3,http://localhost:3000/api/coupons,1,0,0,cpn_u001@eshop.test,fixed_ok
+1795944859914,2,03_Apply_Coupon,400,Bad Request,TG_Coupon_Load 1-2,text,false,Ma phan hoi khac 200,374,251,3,3,http://localhost:3000/api/apply-coupon,2,0,0,cpn_u002@eshop.test,boundary_eq_min
+1795944861089,2,03_Apply_Coupon,200,OK,TG_Coupon_Load 1-3,text,true,,399,251,3,3,http://localhost:3000/api/apply-coupon,2,0,0,cpn_u003@eshop.test,fixed_ok_2
+1795944861092,8,04_Record_Usage,200,OK,TG_Coupon_Load 1-3,text,true,,295,384,3,3,http://localhost:3000/api/coupon-usage,8,0,0,cpn_u003@eshop.test,fixed_ok_2
+1795944861280,2,01_Login,200,OK,TG_Coupon_Load 1-2,text,true,,647,261,3,3,http://localhost:3000/api/login,2,0,0,cpn_u002@eshop.test,vip_ok
+1795944861670,3,03_Apply_Coupon,200,OK,TG_Coupon_Load 1-1,text,true,,399,251,3,3,http://localhost:3000/api/apply-coupon,3,0,0,cpn_u001@eshop.test,fixed_ok
+1795944861674,5,04_Record_Usage,200,OK,TG_Coupon_Load 1-1,text,true,,295,384,3,3,http://localhost:3000/api/coupon-usage,5,0,0,cpn_u001@eshop.test,fixed_ok
+1795944862693,1,02_List_Coupons,200,OK,TG_Coupon_Load 1-2,text,true,,874,343,3,3,http://localhost:3000/api/coupons,1,0,0,cpn_u002@eshop.test,vip_ok
+1795944863119,3,01_Login,200,OK,TG_Coupon_Load 1-3,text,true,,647,261,3,3,http://localhost:3000/api/login,3,0,0,cpn_u003@eshop.test,percent_ok
+1795944864574,3,01_Login,200,OK,TG_Coupon_Load 1-1,text,true,,647,261,3,3,http://localhost:3000/api/login,3,0,0,cpn_u001@eshop.test,below_min
+1795944865207,1,02_List_Coupons,200,OK,TG_Coupon_Load 1-3,text,true,,874,343,3,3,http://localhost:3000/api/coupons,1,0,0,cpn_u003@eshop.test,percent_ok
+1795944865214,2,03_Apply_Coupon,200,OK,TG_Coupon_Load 1-2,text,true,,401,251,3,3,http://localhost:3000/api/apply-coupon,2,0,0,cpn_u002@eshop.test,vip_ok
+1795944865218,8,04_Record_Usage,200,OK,TG_Coupon_Load 1-2,text,true,,295,384,3,3,http://localhost:3000/api/coupon-usage,8,0,0,cpn_u002@eshop.test,vip_ok
+1795944866297,2,02_List_Coupons,200,OK,TG_Coupon_Load 1-1,text,true,,874,343,3,3,http://localhost:3000/api/coupons,2,0,0,cpn_u001@eshop.test,below_min
+1795944867245,2,03_Apply_Coupon,200,OK,TG_Coupon_Load 1-3,text,false,BUSINESS: case=percent_ok code=SAVE10 total=500000 discount=-4500000 final=5000000,396,251,3,3,http://localhost:3000/api/apply-coupon,2,0,0,cpn_u003@eshop.test,percent_ok
+1795944867248,7,04_Record_Usage,200,OK,TG_Coupon_Load 1-3,text,true,,295,384,3,3,http://localhost:3000/api/coupon-usage,7,0,0,cpn_u003@eshop.test,percent_ok
+1795944867389,1,02_List_Coupons,200,OK,TG_Coupon_Load 1-2,text,true,,874,343,3,3,http://localhost:3000/api/coupons,1,0,0,cpn_u002@eshop.test,expired
+1795944867952,2,03_Apply_Coupon,400,Bad Request,TG_Coupon_Load 1-1,text,true,,374,251,3,3,http://localhost:3000/api/apply-coupon,2,0,0,cpn_u001@eshop.test,below_min
+1795944868256,2,02_List_Coupons,200,OK,TG_Coupon_Load 1-3,text,true,,874,343,3,3,http://localhost:3000/api/coupons,2,0,0,cpn_u003@eshop.test,unknown_code
+1795944869600,2,03_Apply_Coupon,400,Bad Request,TG_Coupon_Load 1-2,text,true,,320,252,2,2,http://localhost:3000/api/apply-coupon,2,0,0,cpn_u002@eshop.test,expired
+1795944869932,1,02_List_Coupons,200,OK,TG_Coupon_Load 1-1,text,true,,874,343,1,1,http://localhost:3000/api/coupons,1,0,0,cpn_u001@eshop.test,boundary_eq_min

@@ -1,0 +1,59 @@
+{
+  "group": "Coupon",
+  "description": "Nhom ma giam gia: user dang nhap -> xem danh sach ma (GET /api/coupons) -> ap ma cho gio hang (POST /api/apply-coupon, nhieu case hop le/khong hop le) -> neu ap thanh cong thi ghi nhan luot dung (POST /api/coupon-usage).",
+  "base": { "host": "localhost", "port": 3000 },
+  "data_dir": "../data",
+  "relogin_every": 3,
+  "think_ms": {
+    "default": { "offset": 1000, "random": 2000 },
+    "stress": { "offset": 500, "random": 1000 },
+    "spike": { "offset": 500, "random": 1000 }
+  },
+  "csv": [
+    { "file": "users.csv", "vars": "email,password", "per_vu": true, "quoted": false },
+    { "file": "coupon_cases.csv", "vars": "case,code,total,expect", "quoted": false }
+  ],
+  "steps": [
+    {
+      "label": "01_Login", "method": "POST", "path": "/api/login",
+      "body": { "email": "${email}", "password": "${password}" },
+      "login": true, "expect": "200",
+      "extract": { "token": "$.token" },
+      "json_asserts": [["$.token"]],
+      "slo_group": "auth"
+    },
+    {
+      "label": "02_List_Coupons", "method": "GET", "path": "/api/coupons",
+      "auth": true, "expect": "200",
+      "json_asserts": [["$[0].code"]],
+      "slo_group": "read"
+    },
+    {
+      "label": "03_Apply_Coupon", "method": "POST", "path": "/api/apply-coupon",
+      "body": "{\"code\":\"${code}\",\"total_amount\":${total}}",
+      "expect": "${expect}",
+      "extract": { "couponId": "$.coupon_id" },
+      "groovy": "if (prev.getResponseCode() == '200') {\n  def j = new groovy.json.JsonSlurper().parseText(prev.getResponseDataAsString())\n  long total = vars.get('total') as long\n  boolean ok = j.discount_amount >= 0 && j.final_amount >= 0 && j.final_amount <= total && j.final_amount == total - j.discount_amount\n  if (!ok) {\n    AssertionResult.setFailure(true)\n    AssertionResult.setFailureMessage('BUSINESS: case=' + vars.get('case') + ' code=' + vars.get('code') + ' total=' + total + ' discount=' + j.discount_amount + ' final=' + j.final_amount)\n  }\n}",
+      "slo_group": "read"
+    },
+    {
+      "label": "04_Record_Usage", "method": "POST", "path": "/api/coupon-usage",
+      "auth": true, "think": false,
+      "when": "\"${couponId}\" != \"NOT_FOUND\"",
+      "body": "{\"coupon_id\":${couponId}}",
+      "expect": "200",
+      "json_asserts": [["$.message", "Usage recorded"]],
+      "slo_group": "transactional"
+    }
+  ],
+  "scenarios": {
+    "load": { "threads": 30, "rampup": 30, "duration": 180 },
+    "stress": { "target": 300, "rampup": 5, "steps": 5, "hold": 1, "unit": "M" },
+    "spike": { "base": 10, "base_hold": 240, "spike": 190, "spike_delay": 60, "spike_ramp": 5, "spike_hold": 45 }
+  },
+  "slo": {
+    "auth": { "p95_ms": 100, "error_pct": 0.1 },
+    "read": { "p95_ms": 100, "error_pct": 0.1 },
+    "transactional": { "p95_ms": 200, "error_pct": 0.5 }
+  }
+}

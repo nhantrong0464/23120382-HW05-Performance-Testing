@@ -1,0 +1,9 @@
+case,code,total,expect
+fixed_ok,BIGBUY,600000,200
+vip_ok,VIP100,400000,200
+percent_ok,SAVE10,500000,200
+below_min,SAVE10,100000,400
+expired,EXPIRED,200000,400
+unknown_code,NOPE99,300000,404
+boundary_eq_min,BIGBUY,500000,200
+fixed_ok_2,BIGBUY,900000,200
