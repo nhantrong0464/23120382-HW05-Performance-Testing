@@ -1,3 +1,29 @@
+commit b225b85186d53fffe63d76abb7af4ffcf518b45e
+Author: Nguyễn Ngọc Nhân Trọng <nhantrong0464@gmail.com>
+Date:   2026-11-29 19:36:41 +0700
+
+    docs: AI critique (student draft condensed to ~300 words), audit #23, fix M2 entry
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ ai-audit/AI_AUDIT_REPORT.md                 |   1 +
+ ai-audit/AI_AUDIT_REPORT.pdf                | Bin 152903 -> 155766 bytes
+ ai-audit/AI_CRITIQUE.md                     |  48 ++++++++++++++--------------
+ ai-audit/AI_CRITIQUE.pdf                    | Bin 0 -> 39535 bytes
+ analysis/human-review/misinterpretations.md |   2 +-
+ 5 files changed, 26 insertions(+), 25 deletions(-)
+
+commit 7281dfaa2ee6ed5bf1aaaae84cf495f4b72a2cb6
+Author: Nguyễn Ngọc Nhân Trọng <nhantrong0464@gmail.com>
+Date:   2026-11-29 19:16:34 +0700
+
+    chore: export git log
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ git-log/git_commit_log.txt | 301 +++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 301 insertions(+)
+
 commit 78d2b6d422e97953ebc40d1e0f925478b865ade7
 Author: Nguyễn Ngọc Nhân Trọng <nhantrong0464@gmail.com>
 Date:   2026-11-29 19:12:06 +0700
