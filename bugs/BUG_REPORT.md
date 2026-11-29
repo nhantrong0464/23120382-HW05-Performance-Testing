@@ -1,21 +1,21 @@
 # Bug & performance issue: EShop SUT (HW05, MSSV 23120382)
 
 > Mỗi mục dưới đây viết sẵn theo dạng GitHub Issue: tiêu đề, môi trường, bước tái hiện, kết quả mong đợi / thực tế, bằng chứng.
-> **[SV]** Tạo issue trên repo GitHub, chụp ảnh lưu vào `bugs/screenshots/<mã>.png`, rồi dán link vào cột cuối.
+> Đã tạo GitHub Issues #1–#10 (2026-11-29). **[SV]** Chụp ảnh từng issue, lưu vào `bugs/screenshots/<mã>.png`.
 > Môi trường chung: EShop backend commit `85af3ba` (eshop-sut), Node v22.23.2, Windows 11, http://localhost:3000, DB reset (restart server).
 
 | Mã | Tiêu đề issue | Loại | Mức độ | Link issue |
 |---|---|---|---|---|
-| P1 | Throughput bão hòa ở ~630 req/s (420 VU) do SQLite một kết nối, không bật WAL | performance | Cao | |
-| P2 | `/api/orders/my-orders` không phân trang, không có index `user_id`: độ trễ tăng theo số đơn | performance | Trung bình | |
-| P3 | Giỏ hàng không bị xóa sau checkout: RAM và response `/api/cart` tăng không giới hạn | bug + performance | Trung bình | |
-| P4 | Login thành công nào cũng UPDATE `users` (ghi thừa, tranh khóa với checkout) | performance | Thấp | |
-| C1 | Coupon loại phần trăm cho giảm giá âm: khách phải trả gấp 10 lần | bug nghiệp vụ | **Nghiêm trọng** | |
-| C2 | Coupon: đơn đúng bằng giá trị tối thiểu bị từ chối (`>` thay vì `>=`) | bug | Trung bình | |
-| B1 | Lockout cộng 2 mỗi lần sai, khóa 180 s (spec: 3 lần, 30 s) | bug | Trung bình | |
-| B2 | Response login trả về mật khẩu plaintext | security | Cao | |
-| B6 | SQL injection ở `GET /api/products?search=` | security | Cao | |
-| C3 | `GET /api/coupons` (spec: chỉ Admin) cho mọi user đã đăng nhập | security | Trung bình | |
+| P1 | Throughput bão hòa ở ~630 req/s (420 VU) do SQLite một kết nối, không bật WAL | performance | Cao | [#1](https://github.com/nhantrong0464/23120382-HW05-Performance-Testing/issues/1) |
+| P2 | `/api/orders/my-orders` không phân trang, không có index `user_id`: độ trễ tăng theo số đơn | performance | Trung bình | [#2](https://github.com/nhantrong0464/23120382-HW05-Performance-Testing/issues/2) |
+| P3 | Giỏ hàng không bị xóa sau checkout: RAM và response `/api/cart` tăng không giới hạn | bug + performance | Trung bình | [#3](https://github.com/nhantrong0464/23120382-HW05-Performance-Testing/issues/3) |
+| P4 | Login thành công nào cũng UPDATE `users` (ghi thừa, tranh khóa với checkout) | performance | Thấp | [#4](https://github.com/nhantrong0464/23120382-HW05-Performance-Testing/issues/4) |
+| C1 | Coupon loại phần trăm cho giảm giá âm: khách phải trả gấp 10 lần | bug nghiệp vụ | **Nghiêm trọng** | [#5](https://github.com/nhantrong0464/23120382-HW05-Performance-Testing/issues/5) |
+| C2 | Coupon: đơn đúng bằng giá trị tối thiểu bị từ chối (`>` thay vì `>=`) | bug | Trung bình | [#6](https://github.com/nhantrong0464/23120382-HW05-Performance-Testing/issues/6) |
+| B1 | Lockout cộng 2 mỗi lần sai, khóa 180 s (spec: 3 lần, 30 s) | bug | Trung bình | [#7](https://github.com/nhantrong0464/23120382-HW05-Performance-Testing/issues/7) |
+| B2 | Response login trả về mật khẩu plaintext | security | Cao | [#8](https://github.com/nhantrong0464/23120382-HW05-Performance-Testing/issues/8) |
+| B6 | SQL injection ở `GET /api/products?search=` | security | Cao | [#9](https://github.com/nhantrong0464/23120382-HW05-Performance-Testing/issues/9) |
+| C3 | `GET /api/coupons` (spec: chỉ Admin) cho mọi user đã đăng nhập | security | Trung bình | [#10](https://github.com/nhantrong0464/23120382-HW05-Performance-Testing/issues/10) |
 
 ---
 
