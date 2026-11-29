@@ -1,3 +1,36 @@
+commit 14d6e4b67c296299f1a9552e6841e9bfe2ea03de
+Author: Nguyễn Ngọc Nhân Trọng <nhantrong0464@gmail.com>
+Date:   2026-11-29 17:41:24 +0700
+
+    docs: link bug report entries to GitHub Issues #1-#10
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ bugs/BUG_REPORT.md | 22 +++++++++++-----------
+ 1 file changed, 11 insertions(+), 11 deletions(-)
+
+commit 7977f9e4ddea8fa40437eb05cff5011c22e92c2e
+Author: Nguyễn Ngọc Nhân Trọng <nhantrong0464@gmail.com>
+Date:   2026-11-29 17:39:39 +0700
+
+    docs: add public GitHub repo link to README
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ README.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 0d04daedf7dda5e172de9587d1666f98d9b9609e
+Author: Nguyễn Ngọc Nhân Trọng <nhantrong0464@gmail.com>
+Date:   2026-11-29 17:36:32 +0700
+
+    chore: export git log
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ git-log/git_commit_log.txt | 2062 ++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 2062 insertions(+)
+
 commit 0e75de0e3a1bf9753ebb05fb3a72815e104737d0
 Author: Nguyễn Ngọc Nhân Trọng <nhantrong0464@gmail.com>
 Date:   2026-11-29 17:36:31 +0700
