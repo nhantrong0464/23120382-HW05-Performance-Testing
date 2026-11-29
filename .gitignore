@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# sinh tu dong moi lan chay perf-test-skill
+skill_run.properties
