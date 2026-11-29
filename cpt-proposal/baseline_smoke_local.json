@@ -1,0 +1,88 @@
+{
+  "created_utc": "2026-11-29T09:28:34+00:00",
+  "commit": "85af3ba",
+  "runs": 3,
+  "skip_first": 10,
+  "labels": {
+    "01_Login": {
+      "p95_runs": [
+        7,
+        3,
+        3
+      ],
+      "p95": 3,
+      "err_pct": 0.0,
+      "n_min": 778
+    },
+    "02_Search_Products": {
+      "p95_runs": [
+        2,
+        2,
+        1
+      ],
+      "p95": 2,
+      "err_pct": 0.0,
+      "n_min": 2344
+    },
+    "03_Product_Detail": {
+      "p95_runs": [
+        7,
+        3,
+        2
+      ],
+      "p95": 3,
+      "err_pct": 0.0,
+      "n_min": 2337
+    },
+    "04_Add_To_Cart": {
+      "p95_runs": [
+        2,
+        2,
+        1
+      ],
+      "p95": 2,
+      "err_pct": 0.0,
+      "n_min": 2341
+    },
+    "05_View_Cart": {
+      "p95_runs": [
+        2,
+        1,
+        1
+      ],
+      "p95": 1,
+      "err_pct": 0.0,
+      "n_min": 2341
+    },
+    "06_Checkout": {
+      "p95_runs": [
+        10,
+        5,
+        5
+      ],
+      "p95": 5,
+      "err_pct": 0.0,
+      "n_min": 2350
+    },
+    "07_My_Orders": {
+      "p95_runs": [
+        4,
+        3,
+        3
+      ],
+      "p95": 3,
+      "err_pct": 0.0,
+      "n_min": 2350
+    },
+    "TOTAL": {
+      "p95_runs": [
+        6,
+        4,
+        3
+      ],
+      "p95": 4,
+      "err_pct": 0.0,
+      "n_min": 14846
+    }
+  }
+}
