@@ -1,7 +1,8 @@
 # Hardware & môi trường test
 
 > Đọc tự động bằng PowerShell (`Get-CimInstance Win32_Processor / Win32_OperatingSystem / Win32_DiskDrive`, `Get-PhysicalDisk`) ngày 2026-11-27.
-> **Còn thiếu (sinh viên tự bổ sung):** ảnh `dxdiag` (lưu `dxdiag.txt` + ảnh chụp) và đối chiếu hostname với các bài HW trước.
+> **dxdiag:** [`DxDiag.txt`](DxDiag.txt) (xuất 2026-11-27 19:20:36): Machine name `DESKTOP-H61AH5R`, Ryzen 7 7840H (16 CPUs), 16384 MB RAM (15554 MB khả dụng), Windows 11 Pro build 22631, model 82Y9, **khớp với bảng dưới**.
+> **Còn thiếu (sinh viên):** ảnh chụp cửa sổ dxdiag; đối chiếu hostname với các bài HW trước.
 
 | Hạng mục | Giá trị |
 |---|---|
