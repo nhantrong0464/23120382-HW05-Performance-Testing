@@ -1,0 +1,29 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect,"email","iter"
+1795779783865,25,01_Login,200,OK,TG_Load_Workflow 1-1,text,true,,649,261,2,2,http://localhost:3000/api/login,25,0,20,perf_u004@eshop.test,0
+1795779783913,2,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,453,360,2,2,http://localhost:3000/api/products?search=iPhone,2,0,0,perf_u004@eshop.test,0
+1795779783980,3,01_Login,401,Unauthorized,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),314,263,2,2,http://localhost:3000/api/login,3,0,1,perf_u005@eshop.test,0
+1795779784416,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,true,,451,348,2,2,http://localhost:3000/api/products/1,2,0,0,perf_u004@eshop.test,0
+1795779784933,3,01_Login,401,Unauthorized,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),314,263,2,2,http://localhost:3000/api/login,3,0,0,perf_u005@eshop.test,1
+1795779785353,3,04_Add_To_Cart,200,OK,TG_Load_Workflow 1-1,text,true,,294,428,2,2,http://localhost:3000/api/cart,3,0,0,perf_u004@eshop.test,0
+1795779785358,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,true,,1453,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,0
+1795779785575,1,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,1,0,0,perf_u005@eshop.test,2
+1795779786079,5,06_Checkout,200,OK,TG_Load_Workflow 1-1,text,true,,314,444,2,2,http://localhost:3000/api/checkout,5,0,0,perf_u004@eshop.test,0
+1795779786085,2,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,true,,3051,354,2,2,http://localhost:3000/api/orders/my-orders,2,0,0,perf_u004@eshop.test,0
+1795779786089,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,267,359,2,2,http://localhost:3000/api/products?search=Nokia,1,0,0,perf_u004@eshop.test,1
+1795779786404,2,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,2,0,0,perf_u005@eshop.test,3
+1795779786747,1,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,true,,451,348,2,2,http://localhost:3000/api/products/1,1,0,0,perf_u004@eshop.test,1
+1795779787145,3,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,3,0,0,perf_u005@eshop.test,4
+1795779787514,1,04_Add_To_Cart,200,OK,TG_Load_Workflow 1-1,text,true,,294,428,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,1
+1795779787516,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,true,,1519,342,2,2,http://localhost:3000/api/cart,0,0,0,perf_u004@eshop.test,1
+1795779787883,2,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,2,0,0,perf_u005@eshop.test,5
+1795779788172,9,06_Checkout,200,OK,TG_Load_Workflow 1-1,text,true,,314,453,2,2,http://localhost:3000/api/checkout,9,0,0,perf_u004@eshop.test,1
+1795779788183,2,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,true,,3214,354,2,2,http://localhost:3000/api/orders/my-orders,2,0,0,perf_u004@eshop.test,1
+1795779788186,2,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,450,361,2,2,http://localhost:3000/api/products?search=MacBook,2,0,0,perf_u004@eshop.test,2
+1795779788491,2,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,2,0,0,perf_u005@eshop.test,6
+1795779788936,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,true,,467,348,2,2,http://localhost:3000/api/products/5,2,0,0,perf_u004@eshop.test,2
+1795779789469,2,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,2,0,0,perf_u005@eshop.test,7
+1795779789496,2,04_Add_To_Cart,200,OK,TG_Load_Workflow 1-1,text,true,,294,436,2,2,http://localhost:3000/api/cart,2,0,0,perf_u004@eshop.test,2
+1795779789499,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,true,,1593,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,2
+1795779790228,2,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,2,0,0,perf_u005@eshop.test,8
+1795779790333,8,06_Checkout,200,OK,TG_Load_Workflow 1-1,text,true,,314,454,1,1,http://localhost:3000/api/checkout,8,0,0,perf_u004@eshop.test,2
+1795779790341,2,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,true,,3378,354,1,1,http://localhost:3000/api/orders/my-orders,2,0,0,perf_u004@eshop.test,2

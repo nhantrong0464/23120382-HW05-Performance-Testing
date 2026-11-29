@@ -1,0 +1,406 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect,"email","iter"
+1795779711490,30,01_Login,200,OK,TG_Load_Workflow 1-1,text,true,,649,261,1,1,http://localhost:3000/api/login,30,0,24,perf_u004@eshop.test,0
+1795779711544,2,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,453,360,1,1,http://localhost:3000/api/products?search=iPhone,2,0,0,perf_u004@eshop.test,0
+1795779711689,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,1,1,http://localhost:3000/api/products/999,2,0,0,perf_u004@eshop.test,0
+1795779711801,4,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,1,1,http://localhost:3000/api/cart,4,0,0,perf_u004@eshop.test,0
+1795779711807,2,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,1,1,http://localhost:3000/api/cart,2,0,0,perf_u004@eshop.test,0
+1795779711874,2,01_Login,401,Unauthorized,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),314,263,2,2,http://localhost:3000/api/login,2,0,1,perf_u005@eshop.test,0
+1795779711879,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,450,235,2,2,http://localhost:3000/api/products?search=MacBook,1,0,0,perf_u005@eshop.test,1
+1795779711941,5,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,436,2,2,http://localhost:3000/api/checkout,5,0,0,perf_u004@eshop.test,0
+1795779711948,1,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u004@eshop.test,0
+1795779711951,2,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,461,357,2,2,http://localhost:3000/api/products?search=Tai,2,0,0,perf_u004@eshop.test,1
+1795779712056,5,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,5,0,0,perf_u005@eshop.test,1
+1795779712084,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u004@eshop.test,1
+1795779712203,3,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,3,0,0,perf_u005@eshop.test,1
+1795779712207,2,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,2,0,0,perf_u005@eshop.test,1
+1795779712253,3,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,3,0,0,perf_u004@eshop.test,1
+1795779712257,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,1
+1795779712408,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,315,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u005@eshop.test,1
+1795779712411,1,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u005@eshop.test,1
+1795779712413,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,469,236,2,2,http://localhost:3000/api/products?search=B%C3%A0n,1,0,0,perf_u005@eshop.test,2
+1795779712442,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,447,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u004@eshop.test,1
+1795779712445,2,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,2,0,0,perf_u004@eshop.test,1
+1795779712449,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,267,359,2,2,http://localhost:3000/api/products?search=Nokia,1,0,0,perf_u004@eshop.test,2
+1795779712553,1,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,1,0,0,perf_u004@eshop.test,2
+1795779712593,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u005@eshop.test,2
+1795779712708,2,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,2,0,0,perf_u004@eshop.test,2
+1795779712711,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,2
+1795779712758,1,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,2
+1795779712760,1,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,2
+1795779712875,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,445,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u004@eshop.test,2
+1795779712878,1,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u004@eshop.test,2
+1795779712880,2,01_Login,200,OK,TG_Load_Workflow 1-1,text,true,,649,261,2,2,http://localhost:3000/api/login,2,0,0,perf_u004@eshop.test,3
+1795779712882,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,267,360,2,2,http://localhost:3000/api/products?search=XYZ123,1,0,0,perf_u004@eshop.test,3
+1795779712913,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,327,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u005@eshop.test,2
+1795779712916,1,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u005@eshop.test,2
+1795779712919,1,01_Login,401,Unauthorized,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),314,263,2,2,http://localhost:3000/api/login,1,0,0,perf_u005@eshop.test,3
+1795779712922,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,480,235,2,2,http://localhost:3000/api/products?search=Samsung,1,0,0,perf_u005@eshop.test,4
+1795779713053,3,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,3,0,0,perf_u004@eshop.test,3
+1795779713053,3,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,3,0,0,perf_u005@eshop.test,4
+1795779713205,1,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,3
+1795779713207,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,3
+1795779713220,1,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,4
+1795779713223,0,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,0,0,0,perf_u005@eshop.test,4
+1795779713336,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,447,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u004@eshop.test,3
+1795779713339,2,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,2,0,0,perf_u004@eshop.test,3
+1795779713343,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,450,361,2,2,http://localhost:3000/api/products?search=MacBook,1,0,0,perf_u004@eshop.test,4
+1795779713406,4,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,321,2,2,http://localhost:3000/api/checkout,4,0,0,perf_u005@eshop.test,4
+1795779713411,1,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u005@eshop.test,4
+1795779713414,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,461,231,2,2,http://localhost:3000/api/products?search=Tai,1,0,0,perf_u005@eshop.test,5
+1795779713449,1,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,1,0,0,perf_u004@eshop.test,4
+1795779713553,2,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,2,0,0,perf_u004@eshop.test,4
+1795779713556,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,4
+1795779713598,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u005@eshop.test,5
+1795779713707,2,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,2,0,0,perf_u005@eshop.test,5
+1795779713710,1,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,5
+1795779713746,3,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,446,2,2,http://localhost:3000/api/checkout,3,0,0,perf_u004@eshop.test,4
+1795779713750,2,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,2,0,0,perf_u004@eshop.test,4
+1795779713753,2,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,469,362,2,2,http://localhost:3000/api/products?search=B%C3%A0n,2,0,0,perf_u004@eshop.test,5
+1795779713851,3,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,310,2,2,http://localhost:3000/api/checkout,3,0,0,perf_u005@eshop.test,5
+1795779713855,1,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u005@eshop.test,5
+1795779713858,1,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,1,0,0,perf_u005@eshop.test,6
+1795779713860,1,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,1,0,0,perf_u004@eshop.test,5
+1795779713861,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,267,234,2,2,http://localhost:3000/api/products?search=XYZ123,1,0,0,perf_u005@eshop.test,7
+1795779714020,1,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,5
+1795779714022,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,5
+1795779714037,1,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,1,0,0,perf_u005@eshop.test,7
+1795779714135,1,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,442,2,2,http://localhost:3000/api/checkout,1,0,0,perf_u004@eshop.test,5
+1795779714137,1,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u004@eshop.test,5
+1795779714139,1,01_Login,200,OK,TG_Load_Workflow 1-1,text,true,,649,261,2,2,http://localhost:3000/api/login,1,0,0,perf_u004@eshop.test,6
+1795779714141,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,453,360,2,2,http://localhost:3000/api/products?search=iPhone,1,0,0,perf_u004@eshop.test,6
+1795779714143,1,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,7
+1795779714144,1,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,7
+1795779714306,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u004@eshop.test,6
+1795779714325,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,325,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u005@eshop.test,7
+1795779714327,1,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u005@eshop.test,7
+1795779714329,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,480,235,2,2,http://localhost:3000/api/products?search=Samsung,1,0,0,perf_u005@eshop.test,8
+1795779714443,1,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,1,0,0,perf_u005@eshop.test,8
+1795779714467,2,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,2,0,0,perf_u004@eshop.test,6
+1795779714470,0,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,0,0,0,perf_u004@eshop.test,6
+1795779714569,1,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,8
+1795779714571,1,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,8
+1795779714671,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,450,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u004@eshop.test,6
+1795779714672,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,318,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u005@eshop.test,8
+1795779714675,1,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u005@eshop.test,8
+1795779714674,2,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,2,0,0,perf_u004@eshop.test,6
+1795779714677,2,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,461,357,2,2,http://localhost:3000/api/products?search=Tai,2,0,0,perf_u004@eshop.test,7
+1795779714677,3,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,3,0,0,perf_u005@eshop.test,9
+1795779714681,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,469,236,2,2,http://localhost:3000/api/products?search=B%C3%A0n,1,0,0,perf_u005@eshop.test,10
+1795779714824,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u005@eshop.test,10
+1795779714853,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u004@eshop.test,7
+1795779714994,3,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,3,0,0,perf_u005@eshop.test,10
+1795779714997,1,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,10
+1795779715005,1,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,7
+1795779715007,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,7
+1795779715117,1,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,322,2,2,http://localhost:3000/api/checkout,1,0,0,perf_u005@eshop.test,10
+1795779715120,2,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,2,0,0,perf_u005@eshop.test,10
+1795779715126,2,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,267,233,2,2,http://localhost:3000/api/products?search=Nokia,2,0,0,perf_u005@eshop.test,11
+1795779715181,3,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,446,2,2,http://localhost:3000/api/checkout,3,0,0,perf_u004@eshop.test,7
+1795779715185,2,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,2,0,0,perf_u004@eshop.test,7
+1795779715188,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,267,360,2,2,http://localhost:3000/api/products?search=XYZ123,1,0,0,perf_u004@eshop.test,8
+1795779715233,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u005@eshop.test,11
+1795779715329,3,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,3,0,0,perf_u004@eshop.test,8
+1795779715435,2,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,2,0,0,perf_u005@eshop.test,11
+1795779715437,1,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,11
+1795779715529,3,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,3,0,0,perf_u004@eshop.test,8
+1795779715533,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,8
+1795779715587,3,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,322,2,2,http://localhost:3000/api/checkout,3,0,0,perf_u005@eshop.test,11
+1795779715591,0,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,0,0,0,perf_u005@eshop.test,11
+1795779715593,2,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,2,0,0,perf_u005@eshop.test,12
+1795779715597,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,480,235,2,2,http://localhost:3000/api/products?search=Samsung,1,0,0,perf_u005@eshop.test,13
+1795779715706,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u005@eshop.test,13
+1795779715720,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,442,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u004@eshop.test,8
+1795779715724,1,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u004@eshop.test,8
+1795779715727,2,01_Login,200,OK,TG_Load_Workflow 1-1,text,true,,649,261,2,2,http://localhost:3000/api/login,2,0,0,perf_u004@eshop.test,9
+1795779715730,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,450,361,2,2,http://localhost:3000/api/products?search=MacBook,1,0,0,perf_u004@eshop.test,9
+1795779715818,2,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,2,0,0,perf_u005@eshop.test,13
+1795779715821,1,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,13
+1795779715887,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u004@eshop.test,9
+1795779715937,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,317,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u005@eshop.test,13
+1795779715941,0,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,0,0,0,perf_u005@eshop.test,13
+1795779715943,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,461,231,2,2,http://localhost:3000/api/products?search=Tai,1,0,0,perf_u005@eshop.test,14
+1795779716059,5,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,5,0,0,perf_u004@eshop.test,9
+1795779716065,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,9
+1795779716098,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u005@eshop.test,14
+1795779716169,3,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,449,2,2,http://localhost:3000/api/checkout,3,0,0,perf_u004@eshop.test,9
+1795779716173,2,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,2,0,0,perf_u004@eshop.test,9
+1795779716176,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,469,362,2,2,http://localhost:3000/api/products?search=B%C3%A0n,1,0,0,perf_u004@eshop.test,10
+1795779716230,1,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,14
+1795779716232,1,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,14
+1795779716324,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u004@eshop.test,10
+1795779716398,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,323,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u005@eshop.test,14
+1795779716400,1,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u005@eshop.test,14
+1795779716402,1,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,1,0,0,perf_u005@eshop.test,15
+1795779716404,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,267,234,2,2,http://localhost:3000/api/products?search=XYZ123,1,0,0,perf_u005@eshop.test,16
+1795779716460,2,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,2,0,0,perf_u004@eshop.test,10
+1795779716463,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,10
+1795779716573,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u005@eshop.test,16
+1795779716649,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,442,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u004@eshop.test,10
+1795779716652,2,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,2,0,0,perf_u004@eshop.test,10
+1795779716656,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,453,360,2,2,http://localhost:3000/api/products?search=iPhone,1,0,0,perf_u004@eshop.test,11
+1795779716690,1,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,16
+1795779716692,0,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,0,0,0,perf_u005@eshop.test,16
+1795779716849,3,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,3,0,0,perf_u004@eshop.test,11
+1795779716889,3,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,321,2,2,http://localhost:3000/api/checkout,3,0,0,perf_u005@eshop.test,16
+1795779716893,1,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u005@eshop.test,16
+1795779716895,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,480,235,2,2,http://localhost:3000/api/products?search=Samsung,1,0,0,perf_u005@eshop.test,17
+1795779716986,4,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,4,0,0,perf_u004@eshop.test,11
+1795779716992,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,11
+1795779717002,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u005@eshop.test,17
+1795779717126,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,453,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u004@eshop.test,11
+1795779717129,1,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u004@eshop.test,11
+1795779717131,1,01_Login,200,OK,TG_Load_Workflow 1-1,text,true,,649,261,2,2,http://localhost:3000/api/login,1,0,0,perf_u004@eshop.test,12
+1795779717133,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,450,361,2,2,http://localhost:3000/api/products?search=MacBook,1,0,0,perf_u004@eshop.test,12
+1795779717139,2,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,2,0,0,perf_u005@eshop.test,17
+1795779717141,1,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,17
+1795779717250,4,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,3,0,0,perf_u004@eshop.test,12
+1795779717267,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,325,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u005@eshop.test,17
+1795779717270,0,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,0,0,0,perf_u005@eshop.test,17
+1795779717272,2,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,2,0,0,perf_u005@eshop.test,18
+1795779717276,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,469,236,2,2,http://localhost:3000/api/products?search=B%C3%A0n,1,0,0,perf_u005@eshop.test,19
+1795779717384,3,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,3,0,0,perf_u004@eshop.test,12
+1795779717389,2,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,2,0,0,perf_u004@eshop.test,12
+1795779717423,1,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,1,0,0,perf_u005@eshop.test,19
+1795779717495,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,438,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u004@eshop.test,12
+1795779717498,2,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u004@eshop.test,12
+1795779717501,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,267,359,2,2,http://localhost:3000/api/products?search=Nokia,1,0,0,perf_u004@eshop.test,13
+1795779717532,2,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,2,0,0,perf_u005@eshop.test,19
+1795779717535,1,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,19
+1795779717607,1,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,1,0,0,perf_u004@eshop.test,13
+1795779717681,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,316,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u005@eshop.test,19
+1795779717684,1,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u005@eshop.test,19
+1795779717686,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,267,234,2,2,http://localhost:3000/api/products?search=XYZ123,1,0,0,perf_u005@eshop.test,20
+1795779717774,1,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,13
+1795779717776,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,13
+1795779717855,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u005@eshop.test,20
+1795779717878,1,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,447,2,2,http://localhost:3000/api/checkout,1,0,0,perf_u004@eshop.test,13
+1795779717879,1,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u004@eshop.test,13
+1795779717881,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,453,360,2,2,http://localhost:3000/api/products?search=iPhone,1,0,0,perf_u004@eshop.test,14
+1795779718012,2,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,2,0,0,perf_u005@eshop.test,20
+1795779718014,1,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,20
+1795779718052,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,1,0,0,perf_u004@eshop.test,14
+1795779718153,1,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,323,2,2,http://localhost:3000/api/checkout,1,0,0,perf_u005@eshop.test,20
+1795779718155,1,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u005@eshop.test,20
+1795779718156,2,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,2,0,0,perf_u005@eshop.test,21
+1795779718159,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,450,235,2,2,http://localhost:3000/api/products?search=MacBook,1,0,0,perf_u005@eshop.test,22
+1795779718217,2,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,2,0,0,perf_u004@eshop.test,14
+1795779718220,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,14
+1795779718319,4,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,4,0,0,perf_u005@eshop.test,22
+1795779718353,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,443,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u004@eshop.test,14
+1795779718356,2,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,2,0,0,perf_u004@eshop.test,14
+1795779718360,1,01_Login,200,OK,TG_Load_Workflow 1-1,text,true,,649,261,2,2,http://localhost:3000/api/login,1,0,0,perf_u004@eshop.test,15
+1795779718362,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,461,357,2,2,http://localhost:3000/api/products?search=Tai,1,0,0,perf_u004@eshop.test,15
+1795779718520,2,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,2,0,0,perf_u005@eshop.test,22
+1795779718522,1,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,22
+1795779718596,2,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,2,0,0,perf_u004@eshop.test,15
+1795779718707,1,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,324,2,2,http://localhost:3000/api/checkout,1,0,0,perf_u005@eshop.test,22
+1795779718709,1,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u005@eshop.test,22
+1795779718711,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,469,236,2,2,http://localhost:3000/api/products?search=B%C3%A0n,1,0,0,perf_u005@eshop.test,23
+1795779718776,1,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,15
+1795779718778,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,15
+1795779718891,1,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,2,2,http://localhost:3000/api/products/999,1,0,0,perf_u005@eshop.test,23
+1795779718920,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,449,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u004@eshop.test,15
+1795779718923,2,07_My_Orders,200,OK,TG_Load_Workflow 1-1,text,false,Don NOT_FOUND vua checkout khong xuat hien trong /api/orders/my-orders (read-after-write),267,354,2,2,http://localhost:3000/api/orders/my-orders,2,0,0,perf_u004@eshop.test,15
+1795779718926,1,02_Search_Products,200,OK,TG_Load_Workflow 1-1,text,true,,267,359,2,2,http://localhost:3000/api/products?search=Nokia,1,0,0,perf_u004@eshop.test,16
+1795779719021,3,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,297,2,2,http://localhost:3000/api/cart,3,0,0,perf_u005@eshop.test,23
+1795779719024,1,05_View_Cart,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,216,2,2,http://localhost:3000/api/cart,1,0,0,perf_u005@eshop.test,23
+1795779719074,1,03_Product_Detail,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $['id'],267,350,2,2,http://localhost:3000/api/products/999,1,0,0,perf_u004@eshop.test,16
+1795779719171,2,06_Checkout,400,Bad Request,TG_Load_Workflow 1-2,text,false,Response khong phai JSON (co the la trang loi HTML 500),1499,323,2,2,http://localhost:3000/api/checkout,2,0,0,perf_u005@eshop.test,23
+1795779719174,1,07_My_Orders,403,Forbidden,TG_Load_Workflow 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[403]]]
+
+****** comparison: [[[200]]]
+
+/",295,228,2,2,http://localhost:3000/api/orders/my-orders,1,0,0,perf_u005@eshop.test,23
+1795779719176,2,01_Login,403,Forbidden,TG_Load_Workflow 1-2,text,false,Login khong tra 200 (401 sai mat khau / 403 bi khoa),342,263,2,2,http://localhost:3000/api/login,2,0,0,perf_u005@eshop.test,24
+1795779719180,1,02_Search_Products,200,OK,TG_Load_Workflow 1-2,text,true,,453,234,2,2,http://localhost:3000/api/products?search=iPhone,1,0,0,perf_u005@eshop.test,25
+1795779719270,2,04_Add_To_Cart,400,Bad Request,TG_Load_Workflow 1-1,text,false,Response khong phai JSON (co the la trang loi HTML 500),1504,423,2,2,http://localhost:3000/api/cart,2,0,0,perf_u004@eshop.test,16
+1795779719273,1,05_View_Cart,200,OK,TG_Load_Workflow 1-1,text,false,No results for path: $[0]['id'],267,342,2,2,http://localhost:3000/api/cart,1,0,0,perf_u004@eshop.test,16
+1795779719321,1,03_Product_Detail,200,OK,TG_Load_Workflow 1-2,text,false,No results for path: $['id'],267,224,1,1,http://localhost:3000/api/products/999,1,0,0,perf_u005@eshop.test,25
