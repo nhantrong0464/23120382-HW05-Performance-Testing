@@ -2,7 +2,7 @@
 
 - **Sinh viên:** {Họ tên} – 23120382
 - **Công cụ:** Apache JMeter 5.6.3 (+ jpgc-casutg 2.10) · AI: Claude Code (Claude Opus 5.5, Claude Sonnet 5.5) · Task Manager + `scripts/monitor_node.ps1` / `monitor_system.ps1`
-- **GitHub repo:** {link public}
+- **GitHub repo:** https://github.com/nhantrong0464/23120382-HW05-Performance-Testing
 - **Video demo:** {link YouTube unlisted} · **Video Agent Skill:** {link}
 - **Báo cáo chính:** [`report/23120382_HW05_Report.md`](report/23120382_HW05_Report.md) (+ PDF)
 
