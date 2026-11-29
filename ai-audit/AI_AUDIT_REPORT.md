@@ -30,6 +30,7 @@ I use AI tools for the following tasks,
 | 20 | 2026-11-29 16:28 | Agent Skill | "làm tiếp Agent Skill" → [file](sessions/20261129_agent_skill.md) | `agent-skill/perf-test-skill/`, `demo-coupon/` | Sửa bảng SLO tách lỗi chức năng/hạ tầng; lỗi encoding |
 | 21 | 2026-11-29 17:00 | Giai đoạn 7 | "làm tiếp giai đoạn 7 báo cáo" → [file](sessions/20261129_phase7_report.md) | Báo cáo chính, `bugs/BUG_REPORT.md`, bảng audit này, README, PDF | AI **không** viết AI Critique (SV tự viết) |
 | 22 | 2026-11-29 18:20 | Bonus P4.5: WAL | "làm bonus P4.5 bật WAL rồi chạy lại Stress" / "phân tích kết quả WAL khi chạy xong" → [file](sessions/20261129_P4.5_wal_experiment.md) | `analysis/optimization_experiment.md`, `wal_experiment.patch`, `scripts/wal_experiment.ps1`, 2 lượt Stress | Phát hiện BindException (máy tạo tải); chạy lại lượt gốc để so sánh công bằng |
+| 23 | 2026-11-29 | AI Critique (P7.2) | Sinh viên gửi 4 đoạn nháp để góp ý; sau đó "sửa lại bản rút gọn" | AI góp ý (rõ ràng, đủ 3 câu hỏi, độ dài); khi được yêu cầu, AI **rút gọn** bản 542 từ của sinh viên còn khoảng 300 từ: cắt ý lặp, bỏ 1 câu sai sự thật, không thêm ý mới | Nội dung và lập luận là của sinh viên; sinh viên cần đọc lại và chỉnh theo giọng văn của mình |
 
 ## Thống kê lỗi của AI được phát hiện
 
