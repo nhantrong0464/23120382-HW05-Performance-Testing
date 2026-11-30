@@ -77,7 +77,7 @@ def main():
     ap.add_argument("--write-baseline", help="ghi baseline moi ra file nay (khong so sanh)")
     ap.add_argument("--commit", default="", help="commit sha gan vao baseline")
     ap.add_argument("--rel", type=float, default=0.20, help="nguong tuong doi (0.20 = +20%%)")
-    ap.add_argument("--abs-ms", type=float, default=5.0, help="nguong tuyet doi toi thieu (ms)")
+    ap.add_argument("--abs-ms", type=float, default=2.0, help="nguong tuyet doi toi thieu (ms)")
     ap.add_argument("--err-pp", type=float, default=1.0, help="nguong tang error (diem %%)")
     ap.add_argument("--min-samples", type=int, default=200)
     ap.add_argument("--skip-first", type=int, default=10, help="bo N giay dau (ramp-up)")

@@ -1,5 +1,23 @@
 # P1.4 — Tham số cho các kịch bản Load / Stress / Spike / Soak
 
+## 0. Tham số CHỐT cho workflow v2 (2026-11-30), áp dụng cho các lần chạy chính thức
+
+> Phần §1–§6 bên dưới là lập luận gốc (soạn trước khi chốt workflow). Phần lớn vẫn áp dụng: think-time, ramp-up, cách chọn listener, định nghĩa điểm gãy, công thức Soak. Bảng này ghi các giá trị thực tế đã dùng cho v2 và lý do thay đổi.
+
+| Kịch bản | Plan | Thread Group | VU | Ramp-up / thời lượng | Think | Listener | Ghi chú |
+|---|---|---|---|---|---|---|---|
+| Load | `23120382_Load_20261130.jmx` | Thread Group | 50 | 60 s / 600 s | 1–3 s | Summary Report | Mô hình 50 × 1,08 = 54 req/s (đo được 54,1) |
+| Stress | `23120382_Stress_20261130.jmx` | Concurrency TG + LP probe | **210 → 1.680** (8 bậc × 2 phút, giữ thêm 2 phút) | 16 phút tăng + 2 phút giữ | 0,5–1,5 s | Aggregate Report | Lượt đầu 70 → 560 VU **chưa gãy** (96% mô hình ở 560 VU), nên tăng `target` lên 1.680 và seed 1.700 user |
+| Spike | `23120382_Spike_20261130.jmx` | Ultimate TG | nền 20; +280 ở giây 120 trong 10 s, giữ 60 s | khoảng 6 phút | 0,5–1,5 s | View Results Tree (Errors only) | Giữ nguyên như thiết kế ở §4.3 |
+| Soak | plan Load + `-J` | Thread Group | **630** = 75% × 840 (mức ổn định tối đa của Stress v2) | 60 s / 720 s | 0,5–1,5 s | (HTML report) | Cùng think-time với Stress, để đúng 75% năng lực |
+
+Thay đổi cấu hình JMeter cho v2 (`test-plans/hw05.properties`):
+- `httpclient.reset_state_on_thread_group_iteration=false`: giữ kết nối qua các vòng lặp, tránh cạn cổng TCP tạm ở tải cao.
+- `jmeter.reportgenerator.statistic_window=-1`: percentile trong HTML report tính trên toàn bộ mẫu.
+- `sample_variables` thêm `qty`, `cancelFlag`, `total`.
+
+---
+
 > Đầu vào: [02_workflow_design.md](02_workflow_design.md), [data/README.md](../data/README.md), [hardware_spec.md](../evidence/hardware/hardware_spec.md).
 > Ký hiệu: **[C]** = từ code hoặc số đo · **[GĐ]** = giả định do thiếu dữ liệu nghiệp vụ, phải nêu trong báo cáo · **[S]** = ước tính, cần xác nhận bằng bước hiệu chuẩn (§3).
 

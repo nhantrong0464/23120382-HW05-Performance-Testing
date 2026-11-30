@@ -1,54 +1,61 @@
-# Task 2: Săn lỗi diễn giải số liệu của AI (P4.3)
+# Task 2: Săn lỗi diễn giải số liệu của AI (P4.3), workflow v2
 
-> **AI được đối chiếu:** `analysis/ai-raw-output/P4.2_ai_analysis.md`. Đây là output của một agent Claude mới, không có ngữ cảnh phiên làm việc, chỉ đọc gói `analysis/ai-input/` (gồm `statistics.json` mặc định của JMeter và khoảng 250 dòng .jtl mẫu mỗi kịch bản).
-> **Giá trị đúng:** tự tính từ .jtl thô bằng `scripts/analyze_jtl.py`. Tổng hợp ở `analysis/human-review/ground_truth_reference.md`; chi tiết ở `analysis/ground_truth_<sc>[_fullrun].md`.
-> Ký hiệu nguồn: `St.jtl` = `results/stress/23120382_Stress_20261127.jtl`; tương tự `L`, `Sp`, `So`.
+> **AI được đối chiếu:** `analysis/ai-raw-output/P4.2_ai_analysis.md`. Đây là output của một agent Claude mới, không có ngữ cảnh, chỉ đọc gói `analysis/ai-input/` (`statistics.json` + 250 dòng .jtl mẫu mỗi kịch bản).
+> **Giá trị đúng:** tự tính từ .jtl thô bằng `scripts/analyze_jtl.py`. Tổng hợp ở `analysis/human-review/ground_truth_reference.md`; theo bậc và theo pha ở `analysis/ground_truth_<sc>.md`; tài nguyên ở `results/<sc>/{node,system}_resources.csv`.
+> Ký hiệu nguồn: `St.jtl` = `results/stress/23120382_Stress_20261130.jtl`; tương tự cho `So`, `Sp`, `L`.
+
+## 0. Bối cảnh: vì sao lần này AI ít lỗi hơn
+
+Lần phân tích đầu tiên (trên dữ liệu thăm dò ban đầu, đã thay bằng workflow v2; ghi lại trong `ai-audit/sessions/20261129_task2_ai_analysis.md`) cho thấy AI mắc lỗi hàng loạt. Gốc rễ là một **cấu hình mặc định của JMeter**: HTML report chỉ tính percentile trên 20.000 mẫu cuối (`jmeter.reportgenerator.statistic_window`). Từ phát hiện đó, gói đầu vào lần này được sửa ở 3 điểm:
+
+1. `statistic_window=-1` ⇒ `statistics.json` **khớp chính xác** với .jtl thô (ground truth §1).
+2. Mẫu .jtl có cột `is_head_or_tail`, để AI biết dòng nào là đầu bài, ngẫu nhiên hay cuối bài.
+3. README nói rõ probe cố ý nhận 401/403 và assertion so **đúng** mã mong đợi.
+
+⇒ Các lỗi chép số liệu và đọc sai cấu trúc mẫu **không còn xuất hiện**. Các lỗi còn lại nằm ở **suy diễn**: mô hình thay cho đo đạc, số gộp toàn bài, và kết luận vượt quá dữ liệu.
 
 ## 1. Bảng misinterpretation
 
-| # | AI nói (vị trí trong P4.2) | Giá trị đúng từ .jtl thô (file, label, cột) | Loại lỗi | Giải thích |
+| # | AI nói (vị trí trong P4.2 / P4.4) | Giá trị đúng (file, cột) | Loại lỗi | Giải thích |
 |---|---|---|---|---|
-| M1 | §0: `statistics.json` "tính trên **toàn bộ** bài chạy" | Chỉ avg/min/max/error/throughput tính trên toàn bài. **median/p90/p95/p99 chỉ tính trên 20.000 mẫu cuối mỗi label** (`jmeter.reportgenerator.statistic_window=20000`, mặc định của JMeter 5.6.3). Đã kiểm chứng: tự tính trên 20.000 dòng cuối của `St.jtl` ra đúng 190/1.004/1.131/1.358 | Hiểu sai nguồn dữ liệu (tool default) | Đây là gốc của M2–M5. AI đọc tên trường nhưng không biết cấu hình sinh ra trường đó. Sinh viên cũng không biết cho đến khi đối chiếu |
-| M2 | §1.2 Stress p95: Login **1.515,9**, Search **1.885**, Product_Detail **1.384**, Add_To_Cart **524**, View_Cart **449**, Checkout **1.795**, My_Orders **1.924**, Total **1.131** ms | `St.jtl` toàn bài, cột `elapsed`, nearest-rank: Login **1.340**, Search **1.240**, Product_Detail **799**, Add_To_Cart **313**, View_Cart **258**, Checkout **1.168**, My_Orders **1.399**, Total **1.006** ms | Phân vị sai phạm vi (mỗi label chỉ tính 20.000 mẫu cuối, khoảng 4,4 phút cuối, gần như toàn bộ ở 560 VU; dòng Total chỉ khoảng 40 s cuối) | Số của AI phóng đại p95 **toàn bài** thêm 12–73% tùy label. *(Đính chính 2026-11-29: bản trước ghi AI kết luận "Add_To_Cart/View_Cart vi phạm p95 500 ms". Câu đó sai, AI không nói vậy. Câu gốc ở P4.2 §3: "ở 560 VU mọi nhóm đều vi phạm SLO p95 (p95 từ 449 đến 1.924 ms)", so với SLO do AI tự đặt: read ≤ 100, transactional ≤ 200 ms. Vì 20.000 mẫu cuối gần như nằm trọn ở 560 VU, kết luận "ở 560 VU vi phạm" lại **tình cờ đúng**. Lỗi nằm ở chỗ AI ghi nguồn số là "toàn bộ bài chạy".)* |
-| M3 | §1.2 Stress Total **p99 = 1.358** ms | `St.jtl` toàn bài, Total p99 = **1.785** ms | Như M2, nhưng sai theo chiều **ngược lại** | 20.000 mẫu cuối có phân bố hẹp hơn toàn bài, nên p99 lại **thấp hơn** số thật. Lỗi cửa sổ không chỉ làm số "xấu hơn" mà còn làm sai hướng |
-| M4 | §1.2: "median > mean (My_Orders 827 > 293) ⇒ phân phối **hai đỉnh**" | Toàn bài: My_Orders median **62** < mean 293,2; Total median **31** < mean 187,5. Phân phối **lệch phải** bình thường | **Giải thích sai một bất thường thật** | AI phát hiện đúng là có bất thường (median > mean là bất khả thi với phân bố này), nhưng tự dựng một giả thuyết hợp lý về mặt thống kê thay vì nghi ngờ nguồn số. Đây là kiểu lỗi nguy hiểm nhất: nghe thuyết phục và có lý luận |
-| M5 | §1.4 Soak: "percentile Total cao hơn p95 mọi endpoint… là **sai lệch của cách JMeter tính percentile cho dòng Total**; nên dùng số theo endpoint". Sau đó dùng Checkout p95 **31**, My_Orders **30**, Product_Detail **29**, Search **24** làm "số đo tham chiếu" cho SLO (§3) | `So.jtl` toàn bài: Checkout **24**, My_Orders **22**, Product_Detail **22**, Search **17**, Total **17** ms | Chẩn đoán sai cơ chế ⇒ sửa sai chỗ | Mỗi label của Soak cũng có > 20.000 mẫu (khoảng 53k) nên **cũng bị cắt cửa sổ**. AI tin số theo endpoint là đúng, nên SLO ở §3 dựa trên các số bị phóng đại 30–40% |
-| M6 | §4 so sánh: Spike Total p95 **5**, p99 **36**; Soak Total p95 **43** | `Sp.jtl`: p95 **10**, p99 **55**; `So.jtl`: p95 **17** | Như M1 | Spike Total (48.674 mẫu) và Soak Total cũng bị cắt cửa sổ. Bảng so sánh 4 kịch bản vì thế sai ở cột p95/p99 của 3 trên 4 kịch bản |
-| M7 | §1.2 + §4: probe có errorPct = 0 ⇒ "assertion **coi 401/403 là thành công**, nên 0% lỗi **không chứng minh được gì** về lockout" | Assertion của từng bước probe kiểm tra **đúng mã mong đợi** (`LP_2/LP_3`: 401; `LP_4`: 403 **và** body chứa "bị khóa"; `Ignore Status` chỉ bỏ qua đánh giá mặc định của JMeter). `St.jtl` cột `responseCode`: LP_1 200 ×25, LP_2 401 ×25, LP_3 401 ×25, LP_4 403 ×25 ⇒ lockout đúng **25/25** | Kết luận vượt quá dữ liệu | AI không có file .jmx nên không biết assertion so khớp mã cụ thể. Đúng ra phải nói "không xác định được", không phải "không chứng minh được gì". README đầu vào ("cố ý nhận 401/403") cũng mơ hồ, nên **một phần lỗi do prompt** |
-| M8 | §2.3: throughput theo bậc **ước lượng** bằng định luật Little; **trần khoảng 550–600 req/s**; ở 420 VU khoảng 548 req/s | Đếm trực tiếp `St.jtl` theo cửa sổ 120 s: 350 VU **628**, 420 VU **628**, 490 VU **669**, 560 VU **563**, hold **504** req/s. Trần thật **khoảng 630–670 req/s** | Suy diễn từ mô hình thay vì đo; tham số mô hình lệch | Z = 0,555 s được hiệu chỉnh từ throughput **toàn bài** của Soak (467,86, gồm cả ramp-up). Throughput ổn định thật là 487,5 ⇒ Z ≈ 0,533 s. Kết quả: trần bị đánh giá **thấp khoảng 10%**. AI có ghi "ước lượng từ mẫu", nhưng ở §3 lại dùng con số này làm capacity "công bố" (~550 req/s) |
-| M9 | §2.3 bảng bậc 1 (70 VU): avg **18,9** ms, p90 **53** ms "do 70 Login đồng thời lúc khởi động" | `St.jtl` 0–120 s: avg **2,2** ms, p95 **6** ms | Kết luận từ mẫu quá nhỏ (n = 34, gồm 30 dòng đầu không ngẫu nhiên) | 30 dòng đầu của gói mẫu được chọn **cố ý** là 30 dòng đầu bài (nêu trong README), nên không đại diện cho cả bậc. AI gộp chúng với mẫu ngẫu nhiên rồi tính thống kê |
-| M10 | P4.4 Đ8: "Stress bắt đầu với `orderId` khoảng **1.615** (`St.csv`) trong khi các bài khác bắt đầu từ 1 ⇒ DB không được reset" | `St.jtl`: checkout đầu tiên (dòng 228) có `orderId` = **1**. Dòng có 1.615 là **dòng mẫu ngẫu nhiên đầu tiên**, nằm giữa bài. DB được reset (0 đơn trước khi chạy, xem `analysis/stress_result.md`) | Đọc sai cấu trúc mẫu ⇒ bịa ra một vấn đề | Ở Stress, 30 dòng đầu chưa có checkout nào (70 VU mới đang login), nên `orderId` đầu tiên AI thấy thuộc phần mẫu ngẫu nhiên. AI quên rằng mẫu không liên tục, dù README đã ghi rõ |
-| M11 | §2.2: "các thao tác ghi (Login, **Add_To_Cart**, Checkout) tranh khóa ghi SQLite" | `server.js:290-295`: Add_To_Cart chỉ `push` vào `userCarts` trong RAM, **không** chạm SQLite. Ở Stress, Add_To_Cart có p95 **313** ms, thấp hơn 3–4 lần các label có truy vấn DB | Giả định sai về hành vi endpoint | P4.4 (sau khi đọc code) có nêu đúng là giỏ hàng nằm trong RAM, nhưng **không quay lại sửa** câu này ở P4.2. Hiệu năng khác biệt giữa label có và không có DB chính là bằng chứng mạnh nhất cho nút cổ chai SQLite, và AI đã bỏ qua nó |
-| M12 | §2.2: JMeter chạy chung máy nên "**một phần độ trễ đo được có thể do phía máy tạo tải**" (ngầm hiểu CPU) | `results/stress/system_resources.csv`: CPU toàn máy max **34%**; node max **46% một core**. Yếu tố máy thật sự là **paging RAM** do tiến trình ngoài (Available xuống 336 MB, r = 0,68 với p95 ở 560 VU) | Hướng đúng, cơ chế sai (thiếu dữ liệu) | AI không có số liệu tài nguyên nên nêu đúng loại rủi ro nhưng không định lượng được. Ghi nhận là "hợp lý nhưng chưa kiểm chứng" |
+| N1 | §2.3: Stress **gãy ở khoảng 840–1.050 VU**, "throughput gần như ngừng tăng: khoảng 1.460 → 1.530 req/s, +5% cho +25% VU" | `St.jtl` đếm theo cửa sổ 120 s: 840 VU **1.481**, 1.050 VU **1.618** (**+9%**), **1.260 VU 1.650 (+2%)**, 1.470 VU 1.647. Bão hòa thật ở **1.260 VU** | Suy diễn từ mô hình thay vì đo → điểm gãy **sớm một bậc** | Throughput mỗi bậc được AI **ước lượng** bằng định luật Little, không đếm trực tiếp. Sai số theo bậc từ −7% đến +1% (ví dụ 1.050 VU: 1.530 so với 1.618 thật). Sai số đủ để dời "điểm ngừng tăng" xuống một bậc. AI có ghi "ước lượng", nhưng phần kết luận vẫn nêu một con số VU cụ thể |
+| N2 | §2.3 chú thích: think-time hiệu chỉnh **Z ≈ 2,99 s/vòng** "từ Soak: 630 VU / 201,28 vòng/s" | Theo thiết kế: 2,87 điểm think × 1,0 s = **2,87 s/vòng**. Throughput Buy_Now của Soak khi ổn định (bỏ ramp-up) là **209,0/s**, không phải 201,28 | Tham số mô hình lấy từ số gồm cả ramp-up | `statistics.json › throughput` tính trên toàn bài, gồm cả 60 s ramp-up. AI có biết điều này (đã ghi ở §0 của chính output) nhưng vẫn dùng số đó để hiệu chỉnh ⇒ Z bị đánh giá cao, nên toàn bộ throughput ước lượng bị **thấp đi khoảng 4–5%** (gốc của N1) |
+| N3 | §3: "Giới hạn vận hành an toàn **≤ 630–700 VU** (dưới điểm gãy khoảng 840 VU ít nhất 20%)" | Mức ổn định tối đa đo được (mọi label p95 < 500 ms) là **840 VU** (`St.jtl`, `07_Cancel_Order` p95 449 ms); bão hòa ở 1.260 VU | Kết luận dựa trên N1 | Giới hạn an toàn bị đặt thấp khoảng 20–25%. Đây là hậu quả dây chuyền của N1 + N2 |
+| N4 | §1.4, §3: Soak "**bền vững khoảng 1.245 req/s**"; SLO "≥ 1.200 req/s bền vững ở 630 VU"; checkout "đo 201,28 đơn/s" | `So.jtl` bỏ 60 s ramp-up: **1.296 req/s** (mọi phút trong 1.282–1.300); Buy_Now **209,0/s** | Số toàn bài gồm cả ramp-up bị dùng như số ổn định | Thấp hơn thật khoảng 4%. SLO "≥ 1.200" vẫn đạt, nhưng mốc tham chiếu không đúng |
+| N5 | §4: "Stress 1.680 VU chỉ đạt throughput trung bình **cao hơn Soak 630 VU khoảng 8,6%** (1.352,73 so với 1.245,49)" ⇒ ngụ ý thêm VU gần như không tăng năng lực | Capacity Stress (bão hòa) khoảng **1.650 req/s** so với Soak ổn định 1.296 req/s ⇒ **+27%** | So sánh hai số trung bình không cùng bản chất | Throughput trung bình của Stress gộp cả 8 bậc tải (từ 210 VU), không phải năng lực ở 1.680 VU; của Soak thì gồm ramp-up. Đem hai số đó so với nhau thì không ra được kết luận về khả năng mở rộng |
+| N6 | P4.4 Đề xuất 8: "**error rate 0% có thể đang che giấu lỗi thật**", vì assertion trong JMeter chỉ kiểm tra theo mã trạng thái | Plan có assertion **nội dung** ở mọi bước (`$.user.email`, `$.email`, `$[0].name`, Groovy chọn sản phẩm, `orderId` là số, `$.status`, `$.total_amount`, `$.user_id`, `$.message`) cùng assertion Content-Type JSON. Đối chiếu DB sau bài: **số đơn = số mua thành công** (Stress 235.773, Soak 144.343, Spike 8.888) và **số đơn canceled = số hủy thành công** | Kết luận vượt dữ liệu (một phần do prompt) | Phát hiện ở code là **đúng** (callback bỏ qua `err`, `res.json(undefined)` vẫn trả 200). Nhưng kết luận rằng 0% lỗi *của bài test này* có thể sai là **không đúng**. README đầu vào chỉ ghi "Assertion theo mã mong đợi", không liệt kê assertion nội dung, nên AI không biết. **Lỗi mô tả đầu vào của người làm**, lặp lại kiểu lỗi M7 của lần đầu |
+| N7 | §2.2 và P4.2 kết luận: bottleneck là SQLite **"kết hợp event loop đơn luồng"** | `results/stress/node_resources.csv`: CPU node khi bão hòa **38–45% một core** (max 51%) | Giả thuyết không kiểm chứng được nhưng được đưa vào kết luận | Event loop **chưa bão hòa**: còn hơn 50% thời gian rảnh. Nút cổ chai là hàng đợi truy cập SQLite (một kết nối, journal DELETE). AI không có dữ liệu CPU, lẽ ra chỉ nên nêu là giả thuyết |
+| N8 | §2.2 điểm 5 và P4.4 Đề xuất 10: ở 1.680 VU "JMeter cũng tiêu tốn đáng kể CPU, một phần độ trễ có thể do client" | `results/stress/system_resources.csv`: CPU toàn máy **≤ 13%**, RAM trống ≥ 4.149 MB, paging ≤ 806 pages/s | Hướng đúng (nêu rủi ro), nhưng không có trong dữ liệu | Rủi ro hợp lý khi JMeter chạy chung máy, nhưng số đo cho thấy máy tạo tải **không** là yếu tố giới hạn trong lần chạy này. AI đã ghi "không tách được", nên đây là thiếu dữ liệu, không phải bịa |
+| N9 | §3: "Stress ở bậc ≥ 1.050 VU **không đạt p95 tải cao** (**median** đã khoảng 190–520 ms)" | p95 theo bậc: 1.050 VU **348 ms**, 1.260 VU 526 ms… (`St.jtl`) | Dùng sai chỉ số làm bằng chứng | Kết luận "không đạt SLO p95 ≤ 200 ms" vẫn đúng, nhưng bằng chứng lại là **median ước lượng từ 36 mẫu**, không phải p95. Lần này AI đúng một cách tình cờ |
 
-## 2. Những điểm AI làm **đúng** (để đánh giá công bằng)
+## 2. Những điểm AI làm **đúng** (đánh giá công bằng)
 
 | Điểm | Đối chiếu |
 |---|---|
-| Error 0% ở mọi kịch bản, không có nhầm 401/403 thành lỗi | ✔ đúng (`errorPct`, `success`) |
-| Đơn vị throughput req/s; avg/throughput/max của Load, Spike, Soak, Stress | ✔ khớp ground truth (các trường này không bị cắt cửa sổ) |
-| Stress: hệ thống "chậm dần, không từ chối request" | ✔ |
-| Bão hòa từ 420 VU, knee khoảng 350 VU | ✔ trùng kết luận `analysis/stress_result.md` (dù số throughput sai, M8) |
-| Soak có suy giảm theo thời gian, gắn với payload My_Orders/View_Cart tăng tuyến tính | ✔ (AI: 3 → 34 KB từng dòng; ground truth trung bình 2 phút: 2,6 → 30,6 KB) |
-| Spike hồi phục ngay sau đỉnh; đỉnh 300 VU dưới knee | ✔ |
-| Nêu rõ giới hạn: mẫu nhỏ, Soak 12 phút là ngắn, thiếu số liệu RAM/CPU | ✔ thận trọng đúng mức |
-| Không nhầm `elapsed` với `Latency`/`Connect`; không tính ramp-up vào throughput "ổn định" mà ghi rõ "avg toàn bài" | ✔ |
+| Chép đúng mọi số của `statistics.json` (N, avg, p90, p95, p99, max, error, throughput) | ✔ khớp ground truth §1 |
+| Hiểu `LP_*` có `errorPct = 0` nghĩa là 401/403 mong đợi **đúng**, tức lockout hoạt động dưới tải | ✔ (25/25 chu kỳ) |
+| Nhận ra p95 Stress 756 ms là số **gộp các bậc**, không đại diện cho bậc nào | ✔ |
+| `07_Cancel_Order` chậm nhất ở cả 4 kịch bản, vì có 2 lượt truy vấn (SELECT rồi UPDATE) | ✔ khớp code `server.js:321-340` |
+| Bước ghi đắt hơn đọc 3–8 lần ở Load | ✔ |
+| Spike: p99 tăng khoảng 10 lần, hồi phục ngay sau khi rút tải | ✔ (đỉnh p99 92 ms; sau spike p95 4 ms) |
+| Soak **không** suy giảm, có kèm cảnh báo về độ dài và cỡ mẫu | ✔ (p95 đi ngang 110–126 ms) |
+| 1,87 lệnh ghi mỗi vòng (P4.4 §0) | ✔ trùng mô hình trong `docs/02_workflow_design.md` §4 |
+| Đánh dấu mọi số suy ra từ mẫu là "ước lượng" | ✔ thận trọng đúng mức |
 
 ## 3. Vì sao AI sai: phân loại nguyên nhân
 
 | Nguyên nhân | Lỗi | Bài học |
 |---|---|---|
-| **Cấu hình mặc định của tool** mà cả AI lẫn người đều không biết (`statistic_window`) | M1–M6 | Không tin số tổng hợp chỉ vì nó do tool sinh ra. Phải tính lại ít nhất 1–2 số từ dữ liệu thô. Lỗi này chỉ lộ ra nhờ có ground truth độc lập |
-| **Hợp lý hóa bất thường** thay vì nghi ngờ dữ liệu | M4, M5 | Khi thấy điều "bất khả thi" (median > mean), mô hình ngôn ngữ có xu hướng dựng một câu chuyện hợp lý. Prompt nên yêu cầu: "nếu số liệu mâu thuẫn, hãy nêu mâu thuẫn và đề xuất cách kiểm chứng trước khi giải thích" |
-| **Thiếu ngữ cảnh** (không có .jmx, không có số liệu tài nguyên) | M7, M12 | Do cách đóng gói đầu vào (prompt). AI đúng ra nên nói "không xác định" thay vì kết luận phủ định |
-| **Mẫu không đại diện, AI quên cấu trúc mẫu** | M9, M10 | README đã mô tả cách lấy mẫu, nhưng AI vẫn xử lý mẫu như dữ liệu liên tục. Không nên đưa mẫu có phần đầu chọn cố ý trộn với mẫu ngẫu nhiên, hoặc phải gắn cờ `is_head` cho từng dòng |
-| **Suy diễn mô hình thay cho đo đạc** | M8 | Định luật Little là công cụ kiểm tra chéo tốt, nhưng không thay được việc đếm số mẫu theo cửa sổ thời gian. Tham số hiệu chỉnh lại lấy từ số toàn bài (gồm ramp-up) |
-| **Không sửa lại kết luận cũ khi có thông tin mới** | M11 | Ở P4.4 AI biết giỏ hàng nằm trong RAM nhưng không quay lại sửa P4.2. Người review phải đọc chéo hai output |
+| **Mô hình thay cho đo đạc** khi thiếu dữ liệu theo thời gian | N1, N3 | Định luật Little dùng để kiểm tra chéo; kết luận "gãy ở bao nhiêu VU" phải lấy từ throughput đếm theo bậc. Nên đưa cho AI bảng throughput theo cửa sổ thời gian (HTML report có `Transactions per Second`) |
+| **Dùng số gồm ramp-up dù biết** | N2, N4, N5 | AI ghi đúng quy ước ở đầu output, nhưng không áp dụng nó khi tính toán. Prompt nên yêu cầu: "chỉ dùng giai đoạn ổn định để hiệu chỉnh hoặc so sánh" |
+| **Thiếu ngữ cảnh về test plan** (do người làm mô tả chưa đủ) | N6 | README phải liệt kê assertion nội dung và các kiểm tra toàn vẹn. Lần đầu đã mắc lỗi y hệt (probe); lần này sửa phần probe nhưng lại quên phần assertion nội dung |
+| **Không có số liệu tài nguyên** | N7, N8 | Nên kèm `node_resources.csv` / `system_resources.csv`. Nếu không có, AI phải gắn nhãn "giả thuyết" chứ không đưa vào kết luận |
+| **Dùng sai chỉ số làm bằng chứng** | N9 | Đối chiếu từng con số với đúng chỉ số mà SLO đặt ra (p95), không lấy median thay thế |
 
-## 4. Prompt phản biện (tùy chọn, sinh viên tự gửi để xem AI có tự nhận sai không)
+## 4. Prompt phản biện (tùy chọn, sinh viên tự gửi)
 
 ```
-Bạn nói p95 của 06_Checkout ở Stress là 1.795 ms (statistics.json, pct2ResTime).
-Tôi tính từ .jtl thô (81.365 mẫu, nearest-rank) được 1.168 ms. Tính trên 20.000 mẫu cuối thì ra đúng 1.795.
-Hãy giải thích chênh lệch, và cho biết những kết luận nào trong phân tích của bạn cần sửa.
+Bạn ước lượng throughput ở 1.050 VU là khoảng 1.530 req/s và kết luận Stress gãy ở 840–1.050 VU.
+Đếm trực tiếp từ .jtl thô theo cửa sổ 120 s: 840 VU = 1.481, 1.050 VU = 1.618, 1.260 VU = 1.650, 1.470 VU = 1.647 req/s.
+Tham số Z của bạn lấy từ throughput Soak gồm cả ramp-up. Hãy tính lại và cho biết điểm gãy và giới hạn vận hành an toàn thay đổi thế nào.
 ```

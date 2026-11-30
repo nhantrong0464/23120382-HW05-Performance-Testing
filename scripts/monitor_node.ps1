@@ -44,19 +44,25 @@ try {
   while ($true) {
     Start-Sleep -Seconds $IntervalSec
     try { $p = Get-Process -Id $procId -ErrorAction Stop } catch { Write-Host "Process $procId da ket thuc."; break }
-    $now = Get-Date
-    $cpu = $p.TotalProcessorTime.TotalSeconds
-    $dt = ($now - $prevT).TotalSeconds
-    $oneCore = if ($dt -gt 0) { ($cpu - $prevCpu) / $dt * 100 } else { 0 }
-    $machine = $oneCore / $cores
-    # InvariantCulture + format F (khong phan cach hang nghin): tranh locale vi-VN dung dau phay thap phan lam hong CSV
-    $line = [string]::Format([Globalization.CultureInfo]::InvariantCulture,
-      '{0},{1:F0},{2},{3:F2},{4:F1},{5:F1},{6:F1},{7},{8}',
-      $now.ToString('o'), ($now - $start).TotalSeconds, $procId, $machine, $oneCore,
-      ($p.WorkingSet64 / 1MB), ($p.PrivateMemorySize64 / 1MB), $p.HandleCount, $p.Threads.Count)
-    $line | Out-File -FilePath $Out -Append -Encoding ascii
-    Write-Host ("{0:HH:mm:ss}  CPU 1 core {1,6:N1}%  (may {2,5:N2}%)  RAM {3,7:N1} MB" -f $now, $oneCore, $machine, ($p.WorkingSet64 / 1MB))
-    $prevCpu = $cpu; $prevT = $now
+    # Moi lan do boc try/catch: 1 lan doc loi (vd. file dang bi khoa, thuoc tinh process tam thoi khong doc duoc)
+    # KHONG duoc lam dung ca monitor (Stress v1-WAL va v2 tung mat du lieu sau ~2 phut). Loi ghi ra <Out>.err.
+    try {
+      $now = Get-Date
+      $cpu = $p.TotalProcessorTime.TotalSeconds
+      $dt = ($now - $prevT).TotalSeconds
+      $oneCore = if ($dt -gt 0) { ($cpu - $prevCpu) / $dt * 100 } else { 0 }
+      $machine = $oneCore / $cores
+      # InvariantCulture + format F (khong phan cach hang nghin): tranh locale vi-VN dung dau phay thap phan lam hong CSV
+      $line = [string]::Format([Globalization.CultureInfo]::InvariantCulture,
+        '{0},{1:F0},{2},{3:F2},{4:F1},{5:F1},{6:F1},{7},{8}',
+        $now.ToString('o'), ($now - $start).TotalSeconds, $procId, $machine, $oneCore,
+        ($p.WorkingSet64 / 1MB), ($p.PrivateMemorySize64 / 1MB), $p.HandleCount, $p.Threads.Count)
+      [IO.File]::AppendAllText($Out, $line + "`r`n", [Text.Encoding]::ASCII)
+      Write-Host ("{0:HH:mm:ss}  CPU 1 core {1,6:N1}%  (may {2,5:N2}%)  RAM {3,7:N1} MB" -f $now, $oneCore, $machine, ($p.WorkingSet64 / 1MB))
+      $prevCpu = $cpu; $prevT = $now
+    } catch {
+      [IO.File]::AppendAllText("$Out.err", ("{0:o} {1}`r`n" -f (Get-Date), $_.Exception.Message))
+    }
     if ($DurationSec -gt 0 -and ($now - $start).TotalSeconds -ge $DurationSec) { break }
   }
 } finally {

@@ -1,5 +1,18 @@
 # P1.3 — Dữ liệu test (data-driven) & cấu hình CSV Data Set Config
 
+## 0. File thực sự dùng trong workflow "Account & Orders" (2026-11-30)
+
+| File | Cột | Dùng ở bước | Cấu hình |
+|---|---|---|---|
+| `users.csv` | `email,password` | `01_Login`, assertion `02_View_Profile` | Trong Once Only Controller, All threads, recycle = false, stop thread = true. Seed **600** (Load, Spike) hoặc **1.700** (Stress 1.680 VU, Soak 630 VU) bằng `node scripts/seed_data.js --n <N>` |
+| `order_cases.csv` | `qty,cancelFlag` | `04_Browse_Products` (`total = price × qty`), If của `07_Cancel_Order` / `08_Verify_Canceled` | All threads, recycle; 15 dòng, 5 dòng hủy (khoảng 1/3) |
+| `addresses.csv` | `address` | `05_Buy_Now`, `09_Update_Profile` | All threads, recycle, quoted, UTF-8 |
+| `lockout_users.csv` | `lockEmail,lockPassword` | Lockout probe (Stress) | Current thread group, recycle |
+
+`products.csv` và `keywords.csv` vẫn được `seed_data.js` sinh ra nhưng **không** dùng trong workflow hiện tại: sản phẩm được chọn trực tiếp từ response `GET /api/products` theo danh mục. Các mục dưới đây là thiết kế ban đầu; lập luận về `users.csv` và cấu hình CSV vẫn áp dụng.
+
+---
+
 > Sinh bằng [`scripts/seed_data.js`](../scripts/seed_data.js). Lần chạy đầu: 2026-11-27, N=400, probe=5, mất khoảng 1,4 giây.
 > **`node database.js` xóa toàn bộ users**, nên sau mỗi lần reset DB phải chạy lại `node scripts/seed_data.js`. Script idempotent: user đã login được thì bỏ qua, không đăng ký trùng.
 

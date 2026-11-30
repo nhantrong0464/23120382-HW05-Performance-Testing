@@ -83,7 +83,7 @@
   ],
   "scenarios": {
     "load": { "threads": 50, "rampup": 60, "duration": 600 },
-    "stress": { "target": 560, "rampup": 16, "steps": 8, "hold": 2, "unit": "M" },
+    "stress": { "target": 1680, "rampup": 16, "steps": 8, "hold": 2, "unit": "M" },
     "spike": { "base": 20, "base_ramp": 20, "base_hold": 340, "spike": 280, "spike_delay": 120, "spike_ramp": 10, "spike_hold": 60 }
   },
   "slo": {

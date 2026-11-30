@@ -6,6 +6,8 @@ I use AI tools for the following tasks,
 - Bản đầy đủ của từng phiên (prompt nguyên văn, output, lỗi của AI, human review) nằm trong `ai-audit/sessions/`.
 - Cột "Chấp nhận / sửa" ghi các lỗi AI đã được phát hiện và sửa. **[SV]** bổ sung nhận xét của bạn trong mục "Human review" của từng file phiên.
 
+> **Lưu ý về workflow (2026-11-30):** các dòng #3–#18 và #22 được thực hiện trên **workflow ban đầu** (`Login → Search → Detail → Add to Cart → View Cart → Checkout → My Orders`). Workflow này sau đó bị thay vì trùng với thành viên khác trong nhóm (dòng #24–#25); plan, kết quả và thí nghiệm của nó **đã bị xóa khỏi repo** (vẫn còn trong lịch sử git). Log các phiên đó được **giữ nguyên** để AI Audit đầy đủ và trung thực. Kết quả nộp bài là của workflow v2.
+
 | # | Ngày giờ | Giai đoạn / Task | Prompt (rút gọn) → bản đầy đủ | Output (tóm tắt) | Chấp nhận / sửa |
 |---|---|---|---|---|---|
 | 1 | 2026-11-26 **[SV: giờ]** | P0: phân tích đề | "Phân tích chi tiết yêu cầu bài tập này, tạo khung folder và lập file task kèm danh sách prompt…" → [file](sessions/20261126_P0_requirement_analysis_smoke.md) | `docs/00_PHAN_TICH_YEU_CAU.md`, `docs/TASKS.md`, `docs/PROMPTS.md`, khung thư mục | Chấp nhận; prompt mẫu phải được cá nhân hóa |
@@ -31,6 +33,10 @@ I use AI tools for the following tasks,
 | 21 | 2026-11-29 17:00 | Giai đoạn 7 | "làm tiếp giai đoạn 7 báo cáo" → [file](sessions/20261129_phase7_report.md) | Báo cáo chính, `bugs/BUG_REPORT.md`, bảng audit này, README, PDF | AI **không** viết AI Critique (SV tự viết) |
 | 22 | 2026-11-29 18:20 | Bonus P4.5: WAL | "làm bonus P4.5 bật WAL rồi chạy lại Stress" / "phân tích kết quả WAL khi chạy xong" → [file](sessions/20261129_P4.5_wal_experiment.md) | `analysis/optimization_experiment.md`, `wal_experiment.patch`, `scripts/wal_experiment.ps1`, 2 lượt Stress | Phát hiện BindException (máy tạo tải); chạy lại lượt gốc để so sánh công bằng |
 | 23 | 2026-11-29 | AI Critique (P7.2) | Sinh viên gửi 4 đoạn nháp để góp ý; sau đó "sửa lại bản rút gọn" | AI góp ý (rõ ràng, đủ 3 câu hỏi, độ dài); khi được yêu cầu, AI **rút gọn** bản 542 từ của sinh viên còn khoảng 300 từ: cắt ý lặp, bỏ 1 câu sai sự thật, không thêm ý mới | Nội dung và lập luận là của sinh viên; sinh viên cần đọc lại và chỉnh theo giọng văn của mình |
+| 24 | 2026-11-30 18:50 | Kiểm tra trùng workflow, đề xuất v2 | "luồng của tôi là gì" / "(ảnh luồng của bạn) … có bị trùng không" / "đề xuất luồng mới không trùng" → [file](sessions/20261130_workflow_v2.md) | Đối chiếu quy định của đề; đề xuất workflow Account & Orders (chỉ chung Login, Checkout) | SV duyệt với nhóm rồi chọn "làm theo luồng mới" |
+| 25 | 2026-11-30 19:00 | Làm lại Task 1 (v2) | "làm theo luồng mới" / "tiếp tục" / "Tiếp tục hoàn thành tới giai đoạn như luồng lúc trước" → [file](sessions/20261130_workflow_v2.md) | 3 plan `*_20261130.jmx`, smoke, Load / Stress (mở rộng 1.680 VU) / Spike / Soak 630 VU, phân tích | **Lỗi AI:** Stress ban đầu không đủ tải để gãy, phải chạy lại; monitor node dừng sớm (đã sửa) |
+| 26 | 2026-11-30 20:25 | Task 2 + Task 3 (v2) | (cùng phiên) → [file](sessions/20261130_workflow_v2.md) | Agent mới phân tích dữ liệu v2; 9 lỗi N1–N9; đo nhiễu CPT lại, ngưỡng 2 ms | **Lỗi AI (phiên chính):** README đầu vào thiếu mô tả assertion nội dung, gây lỗi N6 |
+| 27 | 2026-11-30 20:45 | Bỏ luồng cũ, issue, báo cáo | "trước khi push lên nhớ bỏ luồng cũ điền Ảnh GitHub Issues …" → [file](sessions/20261130_workflow_v2.md) | Xóa luồng cũ khỏi repo, cập nhật bug report và Issues #1–#10, chụp ảnh issue, viết lại báo cáo | Giữ log phiên cũ (AI Audit phải đầy đủ) |
 
 ## Thống kê lỗi của AI được phát hiện
 

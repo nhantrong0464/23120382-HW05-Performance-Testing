@@ -31,7 +31,7 @@ for ($i = 1; $i -le $Runs; $i++) {
   Push-Location (Join-Path $root 'test-plans')
   $jtl = "..\results\cpt-noise\smoke_$i.jtl"
   if (Test-Path $jtl) { Remove-Item $jtl }
-  $cmd = "`"$JMeterHome\bin\jmeter.bat`" -n -t 23120382_Load_20261127.jmx -q hw05.properties -l $jtl -j ..\results\cpt-noise\jmeter_$i.log $SmokeArgs"
+  $cmd = "`"$JMeterHome\bin\jmeter.bat`" -n -t 23120382_Load_20261130.jmx -q hw05.properties -l $jtl -j ..\results\cpt-noise\jmeter_$i.log $SmokeArgs"
   cmd /c $cmd | Out-Null
   Pop-Location
   Write-Host ("{0:HH:mm:ss} xong lan {1}/{2} -> {3}" -f (Get-Date), $i, $Runs, $jtl)

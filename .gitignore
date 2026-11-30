@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 # sinh tu dong moi lan chay perf-test-skill
 skill_run.properties
+# .jtl tho > 100 MB: dua len GitHub dang .jtl.gz (noi dung day du, `gzip -dk` de giai nen; analyze_jtl.py doc truc tiep .gz)
+results/stress/23120382_Stress_20261130.jtl
+results/stress/23120382_Stress_20261130_560VU.jtl
+results/soak/23120382_Load_20261130_Soak.jtl
+results/demo_node.csv

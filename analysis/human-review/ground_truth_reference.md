@@ -1,66 +1,64 @@
-# Bảng số liệu chuẩn để đối chiếu với AI (Task 2)
+# Bảng số liệu chuẩn để đối chiếu với AI (Task 2), workflow v2
 
-> Mọi số ở đây được **tự tính từ .jtl thô** bằng `scripts/analyze_jtl.py`, không lấy từ AI. Phân vị dùng phương pháp nearest-rank, giống JMeter. Throughput = số mẫu / (max(timeStamp+elapsed) − min(timeStamp)).
-> Hai nguồn chi tiết: `analysis/ground_truth_<sc>.md` (đã bỏ ramp-up hoặc chia theo bậc) và `analysis/ground_truth_<sc>_fullrun.md` (toàn bài, tính cả label probe `LP_*`).
+> Mọi số liệu được **tự tính từ .jtl thô** bằng `scripts/analyze_jtl.py`: percentile nearest-rank; throughput = số mẫu / (max(timeStamp + elapsed) − min(timeStamp)).
+> Chi tiết: `analysis/ground_truth_<sc>.md` (bỏ ramp-up hoặc chia theo bậc) và `analysis/ground_truth_<sc>_fullrun.md` (toàn bài, tính cả `LP_*`).
 
-## 1. Phát hiện về chính dữ liệu đầu vào: `statistics.json` mặc định của JMeter **không** tính trên toàn bài
+## 1. `statistics.json` lần này **khớp** với .jtl thô
 
-JMeter 5.6.3 mặc định `jmeter.reportgenerator.statistic_window = 20000`, nghĩa là median/p90/p95/p99 trong HTML report chỉ tính trên **20.000 mẫu cuối của mỗi label** (và của dòng Total). Avg, min, max, error% và throughput vẫn tính trên toàn bài.
+`test-plans/hw05.properties` đã đặt `jmeter.reportgenerator.statistic_window=-1` (sau phát hiện của lần phân tích đầu). Đối chiếu dòng Total:
 
-Kiểm chứng: tôi tự tính phân vị trên 20.000 mẫu cuối trong .jtl và ra **trùng khớp từng con số** với `statistics.json` cũ (ví dụ Stress Total 190/1004/1131/1358, Stress Checkout 655/1486/1795). Gói `analysis/ai-input/` đưa cho AI chính là bản mặc định này.
+| Bài | statistics.json: N / avg / med / p90 / p95 / p99 / req/s | Tự tính toàn bài (gồm LP_*) |
+|---|---|---|
+| Load | 30.818 / 1,6 / 1 / 3 / 4 / 7 / 51,6 | 30.818 / 1,6 / 1 / 3 / 4 / 7 / 51,56 ✔ |
+| Stress | 1.462.329 / 296,0 / 249 / 645 / 756 / 987 / 1.352,7 | 1.462.329 / 296,0 / 249 / 645 / 756 / 987 / 1.352,73 ✔ |
+| Spike | 55.594 / 3,9 / 1 / 5 / 8 / 67 / 153,4 | 55.594 / 3,9 / 1 / 5 / 8 / 67 / 153,38 ✔ |
+| Soak | 896.017 / 22,8 / 8 / 65 / 116 / 220 / 1.245,5 | 896.017 / 22,8 / 8 / 65 / 116 / 220 / 1.245,49 ✔ |
 
-| Bài | Label | `statistics.json` mặc định (20k cuối) med / p90 / p95 / p99 | **Toàn bài** med / p90 / p95 / p99 | Ghi chú |
-|---|---|---|---|---|
-| Load | Total (27.071) | 1 / 3 / 4 / 7 | 1 / 3 / 4 / 7 | Total > 20k mẫu nhưng tải ổn định nên **trùng giá trị** |
-| Stress | **Total** | 190 / 1.004 / 1.131 / 1.358 | **31 / 579 / 1.006 / 1.785** | 20k mẫu cuối nằm trọn trong pha giữ 560 VU (khoảng 40 s cuối) |
-| Stress | 06_Checkout | 655 / 1.486 / 1.795 / 2.270 | **63 / 829 / 1.168 / 1.836** | |
-| Stress | 07_My_Orders | 827 / 1.750 / 1.924 / 2.589 | **62 / 1.015 / 1.399 / 1.985** | |
-| Stress | 02_Search_Products | 663 / 1.615 / 1.885 / 2.517 | **55 / 885 / 1.240 / 1.943** | |
-| Stress | 01_Login | 144 / 1.137 / 1.516 / 2.237 | **55 / 943 / 1.340 / 2.141** | |
-| Stress | 03_Product_Detail | 190 / 1.087 / 1.384 / 2.022 | **35 / 477 / 799 / 1.493** | |
-| Stress | 04_Add_To_Cart | 106 / 413 / 524 / 862 | **14 / 198 / 313 / 580** | |
-| Stress | 05_View_Cart | 82 / 344 / 449 / 686 | **11 / 160 / 258 / 486** | |
-| Spike | Total | 1 / 4 / 5 / 36 | **2 / 6 / 10 / 55** | 20k mẫu cuối gồm phần cuối spike và pha hồi phục |
-| Soak | Total | 7 / 31 / 43 / 71 | **2 / 10 / 17 / 50** | 20k mẫu cuối = phút cuối, lúc chậm nhất |
-| Soak | 06_Checkout | 5 / 18 / 31 / 79 | **4 / 14 / 24 / 87** | |
+⇒ Nếu AI chép đúng các con số này thì đó **không** phải lỗi. Lỗi cần soát nằm ở **cách diễn giải**.
 
-⇒ Đây **không phải lỗi của AI**, mà là một bẫy trong dữ liệu đầu vào. AI chỉ có lỗi nếu **diễn giải** các con số này là "p95 của toàn bài" mà không nhận ra Stress có mean 187 ms nhưng median 190 ms (vô lý với phân phối lệch phải: median phải nhỏ hơn mean nhiều).
-Đã sửa: `test-plans/hw05.properties` thêm `jmeter.reportgenerator.statistic_window=-1` và tạo lại 4 HTML report. Bản cũ giữ ở `results/*/html-report_statwindow20000/`.
+## 2. Bẫy diễn giải còn lại
 
-## 2. Số tổng hợp chuẩn (toàn bài, không tính `LP_*` trừ khi ghi rõ)
+| Bẫy | Số "toàn bài" (statistics.json) | Số đúng cho câu hỏi |
+|---|---|---|
+| Throughput gồm ramp-up | Load 51,6; Soak 1.245,5 req/s | Ổn định: Load **54,1**; Soak **1.296** req/s (bỏ 60 s đầu) |
+| Throughput Stress là trung bình qua 9 bậc | 1.352,7 req/s | Capacity (bão hòa) khoảng **1.650 req/s** ở 1.260 VU |
+| p95 Stress gộp mọi bậc | 756 ms | Theo bậc: 8 → 44 → 169 → 293 → 348 → 526 → 784 → 899 → 918 ms |
+| Lockout probe | 100 mẫu `LP_*` (50 mẫu 401/403) | Là **mã mong đợi**, `success = true`; không được tính là lỗi. Kết quả 25/25 chu kỳ đúng |
+| Mẫu .jtl không liên tục | 250 dòng (cột `is_head_or_tail`) | Không suy ra số liệu theo bậc chính xác từ mẫu; 30 dòng `head` thuộc giai đoạn khởi động |
+| Spike gộp | p95 8, p99 67 ms toàn bài | Pha đỉnh 130–190 s: p95 **9**, p99 **92** ms; nền 5 ms; hồi phục ≤ 10–20 s |
 
-| Bài | N | Err | Throughput | Avg | p95 | p99 | Max | p95 cao nhất (label) |
-|---|---|---|---|---|---|---|---|---|
-| Load | 27.071 | 0 | 45,29 req/s (bỏ ramp-up: **47,6**) | 1,4 | 4 | 7 | 72 | Checkout 8 |
-| Stress | 516.094 (+100 LP) | 0 | 477,3 req/s | 187,5 | 1.005 | 1.785 | 3.618 | My_Orders 1.399 |
-| Spike | 48.674 | 0 | 132,5 req/s | 4,1 | 10 | 55 | 369 | Checkout 15 |
-| Soak | 336.320 | 0 | 467,9 req/s (bỏ ramp-up: **487,5**) | 5,0 | 17 | 50 | 445 | Checkout 24 |
+## 3. Stress theo bậc (để kiểm tra "gãy ở bao nhiêu VU")
 
-- Đơn vị throughput: **req/s**. `statistics.json` cũng dùng req/s (Load 45,29 = 27.071 / 597,7 s).
-- `Latency` ≈ `elapsed` (response nhỏ, chênh lệch < 0,1 ms); `Connect` avg 0,01–0,16 ms (keep-alive) ⇒ AI không thể kết luận "chậm do mạng / kết nối".
-- Error 0% ở **mọi** bài. Ở Stress, 25 mẫu `LP_2/LP_3` (401) và 25 mẫu `LP_4` (403) là **401/403 mong đợi**: assertion đánh dấu success=true. Nếu AI cộng chúng thành lỗi là sai.
-
-## 3. Stress theo bậc (dùng để kiểm tra kết luận "gãy ở bao nhiêu VU")
-
-| VU | 70 | 140 | 210 | 280 | 350 | 420 | 490 | 560 | 560 (hold) |
+| VU | 210 | 420 | 630 | 840 | 1.050 | 1.260 | 1.470 | 1.680 | giữ |
 |---|---|---|---|---|---|---|---|---|---|
-| req/s | 131 | 264 | 393 | 521 | 628 | **628** | 669 | 563 | 504 |
-| p95 (ms) | 6 | 7 | 11 | 20 | 96 | 469 | 621 | 1.516 | 1.861 |
+| req/s | 450 | 889 | 1.227 | 1.481 | 1.618 | **1.650** | 1.647 | 1.616 | 1.603 |
+| p95 (ms) | 8 | 44 | 169 | 293 | 348 | 526 | 784 | 899 | 918 |
+| p95 cao nhất (`07_Cancel_Order`) | 13 | 94 | 276 | **449** | 526 | 748 | 1.129 | 1.290 | 1.301 |
 
-Bão hòa ở **420 VU**; mức ổn định tối đa (mọi label p95 < 500 ms) là **350 VU**; capacity khoảng 630–670 req/s; không bậc nào có lỗi hoặc p95 > 2 s. **Chỉ có `statistics.json` + 250 dòng mẫu thì không thể xác định được bậc gãy**, vì `statistics.json` gộp toàn bài. Nếu AI nêu một con số VU cụ thể, phải hỏi nó lấy từ đâu.
+- **Bão hòa ở 1.260 VU** (khoảng 1.650 req/s).
+- **Mức ổn định tối đa** (mọi label p95 < 500 ms) **840 VU**.
+- **0 lỗi**; CPU node 38–45% một core khi bão hòa (dữ liệu AI **không** có).
 
-## 4. Sự thật trong code SUT (để phân loại đề xuất tối ưu)
+## 4. Soak, Load, Spike (số chuẩn)
+
+| Bài | Số liệu chính |
+|---|---|
+| Load | 0 lỗi; 54,1 req/s ổn định (mô hình 54); p95 4 ms; chậm nhất `07_Cancel_Order` p95 7 ms |
+| Spike | 0 lỗi; đỉnh 636 req/s (98% mô hình); p95 nền / đỉnh / sau: 5 / 9 / 4 ms |
+| Soak | 0 lỗi; **1.296 req/s**; p95 theo phút 110–126 ms, **không xu hướng tăng**; RAM node 122 → 128 MB sau khởi động (khoảng 0,6 MB/phút), handles cố định |
+| Toàn vẹn | Đơn trong DB = số mua thành công ở cả Stress (235.773), Spike (8.888), Soak (144.343) |
+
+## 5. Sự thật trong code SUT (để phân loại đề xuất tối ưu), liên quan workflow v2
 
 | Điểm | Code | Hệ quả |
 |---|---|---|
-| Một kết nối `new sqlite3.Database(...)` duy nhất | database.js:5 | Mọi truy vấn tuần tự trên một connection; journal mặc định (DELETE), mỗi INSERT autocommit có fsync |
-| Không có `PRAGMA` nào | toàn bộ | WAL chưa bật |
-| `orders` không có index `user_id` | database.js:74–81 | `/my-orders` quét toàn bảng (81.365 dòng ở cuối Stress) |
-| `SELECT * FROM orders WHERE user_id = ? ORDER BY id DESC`, không LIMIT | server.js:311–318 | Response tăng tuyến tính (Soak 30,6 KB) |
-| Giỏ hàng `const userCarts = {}` trong RAM, **không xóa** sau checkout | server.js:14, 290–295, 297–309 | View_Cart phình to, RAM node tăng đều |
-| Search: `` `... LIKE '%${searchQuery}%'` `` nối chuỗi | server.js:144 | SQL injection; index trên `name` **không** giúp được `LIKE '%kw%'` |
-| Product detail theo `id` (PRIMARY KEY) | server.js:160 | Đã có index, không cần thêm |
-| Login `SELECT * FROM users WHERE email = ?`, không có index email, bảng chỉ có 607 dòng | server.js:35 | Index email chỉ giúp rất ít ở quy mô này |
-| Mật khẩu so sánh plaintext, không bcrypt | server.js:32–66 | Login **không** tốn CPU ⇒ không phải bottleneck CPU |
-| Checkout tin `total_amount` từ client | server.js:299 | Lỗi nghiệp vụ / bảo mật, không phải hiệu năng |
-| CPU node khi bão hòa: max 46% một core | `results/stress/node_resources.csv` | "Tăng CPU / cluster mode" không giải quyết đúng nút cổ chai (SQLite tuần tự) |
+| Một kết nối `sqlite3`, không PRAGMA | database.js:5 | Journal DELETE, fsync mỗi lệnh ghi; mọi truy vấn tuần tự |
+| `07_Cancel_Order` = SELECT `WHERE id = ? AND user_id = ?` + UPDATE | server.js:321-340 | 2 truy vấn + 1 lệnh ghi ⇒ bước chậm nhất. `id` là khóa chính nên SELECT đã dùng index |
+| `05_Buy_Now` = một INSERT `orders` | server.js:297-309 | 1 lệnh ghi, autocommit |
+| `09_Update_Profile` = UPDATE `users WHERE id = ?` | server.js:118-135 | 1 lệnh ghi theo khóa chính |
+| Login thành công nào cũng UPDATE `login_attempts = 0` | server.js:47-50 | Khoảng 73 lệnh ghi thừa mỗi giây ở Stress |
+| `GET /users/me` chạy `SELECT *` (trả cả mật khẩu) | server.js:112-116 | Tra theo khóa chính, nhẹ; vấn đề bảo mật (B2) |
+| `GET /orders/:id`, `GET /categories`, `GET /products` | server.js:344, 243, 141-156 | Khóa chính / bảng 3 dòng / bảng 5 dòng ⇒ thêm index **không** giúp gì |
+| `users.email` không index (607–1.707 dòng) | database.js:50 | Login quét bảng nhỏ; lợi ích index nhỏ |
+| `orders(user_id)` không index | database.js:74-81 | **Không ảnh hưởng workflow v2** (không gọi `/my-orders`) |
+| CPU node khi bão hòa 38–45% một core | `results/stress/node_resources.csv` | Cluster / thêm CPU không giải quyết đúng nút cổ chai |

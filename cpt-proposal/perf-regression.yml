@@ -1,6 +1,6 @@
 # Workflow MAU cho repo eshop-sut (dat tai .github/workflows/perf-regression.yml).
 # Gia dinh: bo test perf cua HW05 duoc copy vao eshop-sut/perf/:
-#   perf/test-plans/{23120382_Load_20261127.jmx, hw05.properties}, perf/data/*.csv,
+#   perf/test-plans/{23120382_Load_20261130.jmx, hw05.properties}, perf/data/*.csv,
 #   perf/scripts/{seed_data.js, perf_gate.py, compare_p95.py}, perf/baseline_{smoke,full}.json
 # CHUA chay thu tren GitHub (de xuat cho Task 3). Thiet ke giai thich trong CPT_PROPOSAL.md.
 name: perf-regression
@@ -95,7 +95,7 @@ jobs:
               for t in $(seq 1 30); do curl -sf http://localhost:3000/api/products > /dev/null && break; sleep 1; done
               (cd ../../backend && node ../perf/scripts/seed_data.js --n 600)
             fi
-            ~/jmeter/bin/jmeter -n -t 23120382_Load_20261127.jmx -q hw05.properties $ARGS \
+            ~/jmeter/bin/jmeter -n -t 23120382_Load_20261130.jmx -q hw05.properties $ARGS \
               -l ../../out/run_$i.jtl -j ../../out/jmeter_$i.log
           done
       - name: So sanh p95 voi baseline
@@ -106,7 +106,7 @@ jobs:
           LEVEL="${{ needs.gate.outputs.level }}"
           if [ "$LEVEL" = "full" ]; then SKIP=60; else SKIP=10; fi
           python3 perf/scripts/compare_p95.py --baseline "perf/baseline_${LEVEL}.json" out/run_*.jtl \
-            --skip-first $SKIP --rel 0.20 --abs-ms 5 --err-pp 1 --md out/report.md
+            --skip-first $SKIP --rel 0.20 --abs-ms 2 --err-pp 1 --md out/report.md
           echo "rc=$?" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
         if: always()

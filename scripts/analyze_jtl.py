@@ -3,7 +3,7 @@
 Tinh "ground truth" tu file .jtl THO cua JMeter (chi dung thu vien chuan, khong can pandas).
 Dung cho: hieu chuan (P1.4 §3), tim diem gay Stress, endurance threshold, va doi chieu so lieu AI (Task 2).
 
-  python scripts/analyze_jtl.py results/load/23120382_Load_20261127.jtl
+  python scripts/analyze_jtl.py results/load/23120382_Load_20261130.jtl
   python scripts/analyze_jtl.py X.jtl --skip-first 60 --md analysis/ground_truth_load.md
   python scripts/analyze_jtl.py X.jtl --buckets 120          # chuoi thoi gian theo cua so 120 s (bac Stress)
   python scripts/analyze_jtl.py X.jtl --window 120 190       # chi xet giay 120..190 (cua so spike)
@@ -19,6 +19,7 @@ Quy uoc (ghi ro de doi chieu voi JMeter / AI):
 """
 import argparse
 import csv
+import gzip
 import math
 import sys
 from collections import Counter, defaultdict
@@ -43,7 +44,9 @@ def pct_linear(sorted_vals, p):
 def load(paths, include_probe):
     rows = []
     for p in paths:
-        with open(p, encoding="utf-8", newline="") as f:
+        # ho tro .jtl.gz (cac file .jtl lon duoc nen gzip khi dua len GitHub)
+        opener = gzip.open if str(p).endswith(".gz") else open
+        with opener(p, "rt", encoding="utf-8", newline="") as f:
             for r in csv.DictReader(f):
                 if not include_probe and r["label"].startswith("LP_"):
                     continue
@@ -139,7 +142,7 @@ def main():
         blines = []
         for k in sorted(bk):
             s = stats(bk[k])
-            co = stats([r for r in bk[k] if r["label"] == "06_Checkout"])
+            co = stats([r for r in bk[k] if r["label"] in ("06_Checkout", "05_Buy_Now")])
             blines.append([f"{k * a.buckets:g}-{(k + 1) * a.buckets:g}", s["vu_max"], s["n"], f"{s['n'] / a.buckets:.1f}",
                            f"{s['err_pct']:.2f}%", f"{s['avg']:.1f}", s["p95"], s["p99"], s["max"],
                            co["p95"] if co else "-"])

@@ -1,9 +1,5 @@
 # AI Critique
 
-<!-- Nội dung: sinh viên tự viết (4 đoạn nháp, 542 từ, 2026-11-29). Theo yêu cầu của sinh viên, AI (Claude Sonnet 5.5) chỉ RÚT GỌN
-còn khoảng 300 từ: cắt ý lặp, bỏ câu sai sự thật ("Add_To_Cart và View_Cart vượt ngưỡng 500 ms"), sửa vài từ cho chính xác
-("cấu hình của bài này" -> "theo mặc định", "token rỗng" -> "thiếu token"). Không thêm ý mới. Đã khai báo trong AI Audit (#23).
-Sinh viên đọc lại, chỉnh theo giọng văn của mình rồi xóa comment này trước khi nộp. -->
 
 ### (1) AI sai, thiên lệch hoặc thiếu ở đâu
 
