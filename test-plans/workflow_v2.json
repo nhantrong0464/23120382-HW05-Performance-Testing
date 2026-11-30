@@ -1,0 +1,94 @@
+{
+  "group": "Account_Orders",
+  "description": "Workflow v2 (2026-11-30, doi de khong trung voi thanh vien khac trong nhom): khach quen quan ly tai khoan va don hang. Login (moi 3 vong) -> xem ho so -> xem danh muc -> duyet san pham theo danh muc -> mua ngay (checkout) -> xem chi tiet don -> (1/3 so vong) huy don + xac nhan da huy -> (moi 5 vong) cap nhat dia chi. Phu du auth / read / transactional.",
+  "base": { "host": "localhost", "port": 3000 },
+  "data_dir": "../data",
+  "relogin_every": 3,
+  "assert_json_content_type": true,
+  "think_ms": {
+    "default": { "offset": 1000, "random": 2000 },
+    "stress": { "offset": 500, "random": 1000 },
+    "spike": { "offset": 500, "random": 1000 }
+  },
+  "csv": [
+    { "file": "users.csv", "vars": "email,password", "per_vu": true, "quoted": false },
+    { "file": "order_cases.csv", "vars": "qty,cancelFlag", "quoted": false },
+    { "file": "addresses.csv", "vars": "address", "quoted": true }
+  ],
+  "steps": [
+    {
+      "label": "01_Login", "method": "POST", "path": "/api/login",
+      "body": "{\"email\":\"${email}\",\"password\":\"${password}\"}",
+      "login": true, "expect": "200",
+      "extract": { "token": "$.token", "userId": "$.user.id" },
+      "json_asserts": [["$.token"], ["$.user.email", "${email}"]],
+      "slo_group": "auth"
+    },
+    {
+      "label": "02_View_Profile", "method": "GET", "path": "/api/users/me",
+      "auth": true, "think": false, "expect": "200",
+      "json_asserts": [["$.email", "${email}"]],
+      "slo_group": "auth"
+    },
+    {
+      "label": "03_List_Categories", "method": "GET", "path": "/api/categories",
+      "think": false, "expect": "200",
+      "extract": { "categoryId": ["$[*].id", 0] },
+      "json_asserts": [["$[0].name"]],
+      "slo_group": "read"
+    },
+    {
+      "label": "04_Browse_Products", "method": "GET", "path": "/api/products",
+      "expect": "200", "next_loop_on_error": true,
+      "post_groovy": "import groovy.json.JsonSlurper\nvars.put('prodId', 'NOT_FOUND'); vars.put('total', '0')\ntry {\n  def list = new JsonSlurper().parseText(prev.getResponseDataAsString())\n  def cands = list.findAll { String.valueOf(it.category_id) == vars.get('categoryId') }\n  if (!cands.isEmpty()) {\n    def p = cands[new Random().nextInt(cands.size())]\n    long price = (p.price as String) as long   // B5: id chan tra price dang chuoi\n    int qty = (vars.get('qty') ?: '1') as int\n    vars.put('prodId', String.valueOf(p.id)); vars.put('prodPrice', String.valueOf(price)); vars.put('total', String.valueOf(price * qty))\n  }\n} catch (Exception e) { log.warn('04_Browse_Products: ' + e.message) }",
+      "groovy": "if (vars.get('prodId') == 'NOT_FOUND') { AssertionResult.setFailure(true); AssertionResult.setFailureMessage('Khong chon duoc san pham thuoc danh muc ' + vars.get('categoryId')) }",
+      "slo_group": "read"
+    },
+    {
+      "label": "05_Buy_Now", "method": "POST", "path": "/api/checkout",
+      "auth": true, "expect": "200", "next_loop_on_error": true,
+      "body": "{\"total_amount\":${total},\"shipping_address\":\"${address}\"}",
+      "extract": { "orderId": "$.orderId" },
+      "groovy": "if (!(vars.get('orderId') ==~ /\\d+/)) { AssertionResult.setFailure(true); AssertionResult.setFailureMessage('orderId khong phai so: ' + vars.get('orderId')) }",
+      "slo_group": "transactional"
+    },
+    {
+      "label": "06_Order_Detail", "method": "GET", "path": "/api/orders/${orderId}",
+      "auth": true, "think": false, "expect": "200",
+      "json_asserts": [["$.status", "pending"], ["$.total_amount", "${total}"], ["$.user_id", "${userId}"]],
+      "slo_group": "read"
+    },
+    {
+      "label": "07_Cancel_Order", "method": "PUT", "path": "/api/orders/${orderId}/cancel",
+      "auth": true, "expect": "200",
+      "when": "\"${cancelFlag}\" == \"1\"",
+      "json_asserts": [["$.message", "Order canceled successfully"]],
+      "slo_group": "transactional"
+    },
+    {
+      "label": "08_Verify_Canceled", "method": "GET", "path": "/api/orders/${orderId}",
+      "auth": true, "think": false, "expect": "200",
+      "when": "\"${cancelFlag}\" == \"1\"",
+      "json_asserts": [["$.status", "canceled"]],
+      "slo_group": "read"
+    },
+    {
+      "label": "09_Update_Profile", "method": "PUT", "path": "/api/users/me",
+      "auth": true, "expect": "200",
+      "when": "${iter} % 5 == 4",
+      "body": "{\"name\":\"Perf User ${__threadNum}\",\"shipping_address\":\"${address}\",\"phone\":\"09${__Random(10000000,99999999)}\"}",
+      "json_asserts": [["$.message", "Profile updated"]],
+      "slo_group": "transactional"
+    }
+  ],
+  "scenarios": {
+    "load": { "threads": 50, "rampup": 60, "duration": 600 },
+    "stress": { "target": 560, "rampup": 16, "steps": 8, "hold": 2, "unit": "M" },
+    "spike": { "base": 20, "base_ramp": 20, "base_hold": 340, "spike": 280, "spike_delay": 120, "spike_ramp": 10, "spike_hold": 60 }
+  },
+  "slo": {
+    "auth": { "p95_ms": 500, "error_pct": 1 },
+    "read": { "p95_ms": 500, "error_pct": 1 },
+    "transactional": { "p95_ms": 500, "error_pct": 1 }
+  }
+}

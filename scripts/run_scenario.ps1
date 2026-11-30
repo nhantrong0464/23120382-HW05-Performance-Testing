@@ -24,7 +24,7 @@ param(
   [Parameter(Mandatory = $true)][ValidateSet('Load', 'Stress', 'Spike', 'Soak')][string]$Scenario,
   [string]$JMeterHome = $env:JMETER_HOME,
   [string]$Mssv = '23120382',
-  [string]$PlanDate = '20261127',
+  [string]$PlanDate = '20261130',
   [string]$Tag = '',
   [string]$Extra = '',
   [string]$ResultsDir = 'results'   # tuong doi so voi thu muc goc HW5

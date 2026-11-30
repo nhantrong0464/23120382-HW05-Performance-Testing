@@ -95,16 +95,31 @@ def json_assert(path, expected=None):
                 + "</JSONPathAssertion>")
 
 
-def json_extract(var, path):
+def json_extract(var, path, match="1"):
+    # match: "1" = phan tu dau, "0" = ngau nhien, "-1" = tat ca
     return node(f'<JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="Extract {esc(var)}" enabled="true">'
                 + sp("JSONPostProcessor.referenceNames", var) + sp("JSONPostProcessor.jsonPathExprs", path)
-                + sp("JSONPostProcessor.match_numbers", "1") + sp("JSONPostProcessor.defaultValues", "NOT_FOUND") + "</JSONPostProcessor>")
+                + sp("JSONPostProcessor.match_numbers", match) + sp("JSONPostProcessor.defaultValues", "NOT_FOUND") + "</JSONPostProcessor>")
 
 
 def groovy_assert(name, script):
     return node(f'<JSR223Assertion guiclass="TestBeanGUI" testclass="JSR223Assertion" testname="{esc(name)}" enabled="true">'
                 + sp("scriptLanguage", "groovy") + sp("parameters", "") + sp("filename", "") + sp("cacheKey", "true")
                 + sp("script", script) + "</JSR223Assertion>")
+
+
+def groovy_post(name, script):
+    return node(f'<JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="{esc(name)}" enabled="true">'
+                + sp("scriptLanguage", "groovy") + sp("parameters", "") + sp("filename", "") + sp("cacheKey", "true")
+                + sp("script", script) + "</JSR223PostProcessor>")
+
+
+def assert_json_content_type():
+    return node('<ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Assert Content-Type JSON (all samplers)" enabled="true">'
+                f'<collectionProp name="Asserion.test_strings">{sp("0", "application/json")}</collectionProp>'
+                + sp("Assertion.custom_message", "Response khong phai JSON (co the la trang loi HTML)")
+                + sp("Assertion.test_field", "Assertion.response_headers") + bp("Assertion.assume_success", False)
+                + '<intProp name="Assertion.test_type">16</intProp></ResponseAssertion>')
 
 
 def result_action_next_loop(label):
@@ -141,13 +156,15 @@ def sampler(step):
     if step.get("auth"):
         ch += header_manager("Authorization: Bearer ${token}", {"Authorization": "Bearer ${token}"})
     for var, path in step.get("extract", {}).items():
-        ch += json_extract(var, path)
+        ch += json_extract(var, path[0], str(path[1])) if isinstance(path, list) else json_extract(var, path)
+    if step.get("post_groovy"):
+        ch += groovy_post(f"Xu ly sau {step['label']}", step["post_groovy"])
     ch += assert_code(str(step.get("expect", "200")))
     for item in step.get("json_asserts", []):
         ch += json_assert(item[0], item[1] if len(item) > 1 else None)
     if step.get("groovy"):
         ch += groovy_assert(f"Business rule {step['label']}", step["groovy"])
-    if step.get("login"):
+    if step.get("login") or step.get("next_loop_on_error"):
         ch += result_action_next_loop(step["label"])
     return node(xml, ch)
 
@@ -159,6 +176,8 @@ def workflow_tree(wf):
         if not c.get("per_vu"):
             t += csv_dataset(c)
     t += counter()
+    if wf.get("assert_json_content_type"):
+        t += assert_json_content_type()
     if per_vu:
         once = "".join(csv_dataset(c) for c in per_vu)
         once += node('<TestAction guiclass="TestActionGui" testclass="TestAction" testname="00_Load_User" enabled="true">'

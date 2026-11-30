@@ -1,0 +1,122 @@
+2026-11-30 19:10:00,890 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-11-30 19:10:00,908 INFO o.a.j.JMeter: Loading user properties from: D:\tools\apache-jmeter-5.6.3\bin\user.properties
+2026-11-30 19:10:00,908 INFO o.a.j.JMeter: Loading system properties from: D:\tools\apache-jmeter-5.6.3\bin\system.properties
+2026-11-30 19:10:00,908 INFO o.a.j.JMeter: Loading additional properties from: hw05.properties
+2026-11-30 19:10:00,909 INFO o.a.j.JMeter: Setting JMeter property: target=12
+2026-11-30 19:10:00,909 INFO o.a.j.JMeter: Setting JMeter property: steps=3
+2026-11-30 19:10:00,909 INFO o.a.j.JMeter: Setting JMeter property: rampup=30
+2026-11-30 19:10:00,909 INFO o.a.j.JMeter: Setting JMeter property: hold=10
+2026-11-30 19:10:00,909 INFO o.a.j.JMeter: Setting JMeter property: step_unit=S
+2026-11-30 19:10:00,909 INFO o.a.j.JMeter: Setting JMeter property: probe_delay=2
+2026-11-30 19:10:00,909 INFO o.a.j.JMeter: Setting JMeter property: probe_duration=40
+2026-11-30 19:10:00,909 INFO o.a.j.JMeter: Setting JMeter property: probe_pace=9000
+2026-11-30 19:10:00,917 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-11-30 19:10:00,917 INFO o.a.j.JMeter: Version 5.6.3
+2026-11-30 19:10:00,917 INFO o.a.j.JMeter: java.version=17.0.18
+2026-11-30 19:10:00,917 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-11-30 19:10:00,917 INFO o.a.j.JMeter: os.name=Windows 11
+2026-11-30 19:10:00,917 INFO o.a.j.JMeter: os.arch=amd64
+2026-11-30 19:10:00,917 INFO o.a.j.JMeter: os.version=10.0
+2026-11-30 19:10:00,917 INFO o.a.j.JMeter: file.encoding=Cp1252
+2026-11-30 19:10:00,917 INFO o.a.j.JMeter: java.awt.headless=true
+2026-11-30 19:10:00,917 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-11-30 19:10:00,917 INFO o.a.j.JMeter: Available Processors =16
+2026-11-30 19:10:00,926 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-11-30 19:10:00,926 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-11-30 19:10:00,926 INFO o.a.j.JMeter: JMeterHome=D:\tools\apache-jmeter-5.6.3
+2026-11-30 19:10:00,926 INFO o.a.j.JMeter: user.dir  =D:\Ki?m th? ph?n m?m\HW5\test-plans
+2026-11-30 19:10:00,926 INFO o.a.j.JMeter: PWD       =D:\Ki?m th? ph?n m?m\HW5\test-plans
+2026-11-30 19:10:00,926 INFO o.a.j.JMeter: IP: 10.0.110.250 Name: DESKTOP-H61AH5R FullName: DESKTOP-H61AH5R
+2026-11-30 19:10:00,938 INFO o.a.j.s.FileServer: Default base='D:\Ki?m th? ph?n m?m\HW5\test-plans'
+2026-11-30 19:10:00,938 INFO o.a.j.s.FileServer: Set new base='D:\Ki?m th? ph?n m?m\HW5\test-plans'
+2026-11-30 19:10:01,090 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-30 19:10:01,108 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-30 19:10:01,115 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-30 19:10:01,118 INFO o.a.j.s.SaveService: Loading file: 23120382_Stress_20261130.jmx
+2026-11-30 19:10:01,182 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 19:10:01,182 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 19:10:01,182 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 19:10:01,182 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 19:10:01,182 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-30 19:10:01,182 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-30 19:10:01,225 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-11-30 19:10:01,235 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-30 19:10:01,236 INFO o.a.j.s.SampleEvent: List of sample_variables: [email, iter, orderId]
+2026-11-30 19:10:01,236 INFO o.a.j.s.SampleEvent: List of sample_variables: [email, iter, orderId]
+2026-11-30 19:10:01,239 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-11-30 19:10:01,239 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-11-30 19:10:01,261 INFO o.a.j.r.ClassFinder: Will scan jar D:\tools\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-1.6.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-11-30 19:10:01,328 INFO o.a.j.r.ClassFinder: Will scan jar D:\tools\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-casutg-2.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-11-30 19:10:01,490 INFO o.a.j.JMeter: Running test (1796040601490)
+2026-11-30 19:10:01,501 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : TG_Account_Orders_Stress (Concurrency, 8 bac den 560)
+2026-11-30 19:10:01,502 INFO o.a.j.e.StandardJMeterEngine: Starting 12 threads for group TG_Account_Orders_Stress (Concurrency, 8 bac den 560).
+2026-11-30 19:10:01,502 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-30 19:10:01,504 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 2 : LP_Lockout_Probe (1 VU, tai khoan rieng)
+2026-11-30 19:10:01,504 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group LP_Lockout_Probe (1 VU, tai khoan rieng).
+2026-11-30 19:10:01,504 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-30 19:10:01,504 INFO o.a.j.t.ThreadGroup: Starting thread group... number=2 threads=1 ramp-up=1 delayedStart=false
+2026-11-30 19:10:01,504 INFO c.b.j.t.c.ConcurrencyThreadStarter: Start supplying threads
+2026-11-30 19:10:01,510 INFO o.a.j.t.ThreadGroup: Started thread group number 2
+2026-11-30 19:10:01,510 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-30 19:10:01,512 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-11-30 19:10:01,512 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-11-30 19:10:01,512 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-11-30 19:10:01,512 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-11-30 19:10:01,522 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-2
+2026-11-30 19:10:01,522 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-1
+2026-11-30 19:10:01,522 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-3
+2026-11-30 19:10:01,523 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-4
+2026-11-30 19:10:01,525 INFO o.a.j.s.FileServer: Stored: ../data/addresses.csv
+2026-11-30 19:10:01,545 INFO o.a.j.s.FileServer: Stored: ../data/order_cases.csv
+2026-11-30 19:10:01,545 INFO o.a.j.s.FileServer: Stored: ../data/users.csv
+2026-11-30 19:10:02,348 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = DESKTOP-H61AH5R
+2026-11-30 19:10:02,352 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-11-30 19:10:02,435 INFO o.a.j.r.Summariser: summary +      1 in 00:00:01 =    1.1/s Avg:    23 Min:    23 Max:    23 Err:     0 (0.00%) Active: 4 Started: 4 Finished: 0
+2026-11-30 19:10:03,504 INFO o.a.j.t.JMeterThread: Thread started: LP_Lockout_Probe (1 VU, tai khoan rieng) 2-1
+2026-11-30 19:10:03,504 INFO o.a.j.s.FileServer: Stored: ../data/lockout_users.csv Alias: ../data/lockout_users.csv@1137989065
+2026-11-30 19:10:04,875 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2026-11-30 19:10:04,875 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2026-11-30 19:10:11,532 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-5
+2026-11-30 19:10:11,534 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-6
+2026-11-30 19:10:11,534 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-7
+2026-11-30 19:10:11,535 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-8
+2026-11-30 19:10:21,545 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-9
+2026-11-30 19:10:21,546 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-10
+2026-11-30 19:10:21,547 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-11
+2026-11-30 19:10:21,548 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-12
+2026-11-30 19:10:30,113 INFO o.a.j.r.Summariser: summary +    494 in 00:00:28 =   17.8/s Avg:     2 Min:     0 Max:    16 Err:     0 (0.00%) Active: 13 Started: 13 Finished: 0
+2026-11-30 19:10:30,114 INFO o.a.j.r.Summariser: summary =    495 in 00:00:29 =   17.3/s Avg:     2 Min:     0 Max:    23 Err:     0 (0.00%)
+2026-11-30 19:10:41,563 INFO c.b.j.t.c.ConcurrencyThreadStarter: Done supplying threads
+2026-11-30 19:10:41,691 INFO o.a.j.t.JMeterThread: Thread is done: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-4
+2026-11-30 19:10:41,691 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-4
+2026-11-30 19:10:41,714 INFO o.a.j.t.JMeterThread: Thread is done: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-12
+2026-11-30 19:10:41,714 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-12
+2026-11-30 19:10:41,798 INFO o.a.j.t.JMeterThread: Thread is done: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-7
+2026-11-30 19:10:41,798 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-7
+2026-11-30 19:10:41,818 INFO o.a.j.t.JMeterThread: Thread is done: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-9
+2026-11-30 19:10:41,818 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-9
+2026-11-30 19:10:41,834 INFO o.a.j.t.JMeterThread: Thread is done: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-1
+2026-11-30 19:10:41,834 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-1
+2026-11-30 19:10:41,949 INFO o.a.j.t.JMeterThread: Thread is done: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-8
+2026-11-30 19:10:41,949 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-8
+2026-11-30 19:10:42,040 INFO o.a.j.t.JMeterThread: Thread is done: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-3
+2026-11-30 19:10:42,041 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-3
+2026-11-30 19:10:42,144 INFO o.a.j.t.JMeterThread: Thread is done: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-11
+2026-11-30 19:10:42,145 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-11
+2026-11-30 19:10:42,255 INFO o.a.j.t.JMeterThread: Thread is done: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-6
+2026-11-30 19:10:42,255 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-6
+2026-11-30 19:10:42,259 INFO o.a.j.t.JMeterThread: Thread is done: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-2
+2026-11-30 19:10:42,259 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-2
+2026-11-30 19:10:42,399 INFO o.a.j.t.JMeterThread: Thread is done: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-10
+2026-11-30 19:10:42,400 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-10
+2026-11-30 19:10:42,667 INFO o.a.j.t.JMeterThread: Thread is done: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-5
+2026-11-30 19:10:42,667 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Stress (Concurrency, 8 bac den 560)-ThreadStarter 1-5
+2026-11-30 19:10:43,505 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LP_Lockout_Probe (1 VU, tai khoan rieng) 2-1
+2026-11-30 19:10:43,505 INFO o.a.j.t.JMeterThread: Thread finished: LP_Lockout_Probe (1 VU, tai khoan rieng) 2-1
+2026-11-30 19:10:43,505 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-30 19:10:43,505 INFO o.a.j.s.FileServer: Close: ../data/lockout_users.csv@1137989065
+2026-11-30 19:10:43,505 INFO o.a.j.s.FileServer: Close: ../data/addresses.csv
+2026-11-30 19:10:43,505 INFO o.a.j.s.FileServer: Close: ../data/order_cases.csv
+2026-11-30 19:10:43,505 INFO o.a.j.s.FileServer: Close: ../data/users.csv
+2026-11-30 19:10:43,508 INFO o.a.j.r.Summariser: summary +    330 in 00:00:13 =   24.6/s Avg:     1 Min:     0 Max:    20 Err:     0 (0.00%) Active: 0 Started: 13 Finished: 13
+2026-11-30 19:10:43,508 INFO o.a.j.r.Summariser: summary =    825 in 00:00:42 =   19.6/s Avg:     2 Min:     0 Max:    23 Err:     0 (0.00%)

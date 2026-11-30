@@ -1,0 +1,72 @@
+2026-11-30 19:09:06,754 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-11-30 19:09:06,770 INFO o.a.j.JMeter: Loading user properties from: D:\tools\apache-jmeter-5.6.3\bin\user.properties
+2026-11-30 19:09:06,772 INFO o.a.j.JMeter: Loading system properties from: D:\tools\apache-jmeter-5.6.3\bin\system.properties
+2026-11-30 19:09:06,772 INFO o.a.j.JMeter: Loading additional properties from: hw05.properties
+2026-11-30 19:09:06,772 INFO o.a.j.JMeter: Setting JMeter property: threads=2
+2026-11-30 19:09:06,772 INFO o.a.j.JMeter: Setting JMeter property: rampup=1
+2026-11-30 19:09:06,772 INFO o.a.j.JMeter: Setting JMeter property: duration=30
+2026-11-30 19:09:06,772 INFO o.a.j.JMeter: Setting JMeter property: data_dir=../evidence/smoke-v2/data_neg
+2026-11-30 19:09:06,778 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-11-30 19:09:06,778 INFO o.a.j.JMeter: Version 5.6.3
+2026-11-30 19:09:06,778 INFO o.a.j.JMeter: java.version=17.0.18
+2026-11-30 19:09:06,778 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-11-30 19:09:06,778 INFO o.a.j.JMeter: os.name=Windows 11
+2026-11-30 19:09:06,778 INFO o.a.j.JMeter: os.arch=amd64
+2026-11-30 19:09:06,778 INFO o.a.j.JMeter: os.version=10.0
+2026-11-30 19:09:06,778 INFO o.a.j.JMeter: file.encoding=Cp1252
+2026-11-30 19:09:06,778 INFO o.a.j.JMeter: java.awt.headless=true
+2026-11-30 19:09:06,778 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-11-30 19:09:06,778 INFO o.a.j.JMeter: Available Processors =16
+2026-11-30 19:09:06,787 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-11-30 19:09:06,787 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-11-30 19:09:06,787 INFO o.a.j.JMeter: JMeterHome=D:\tools\apache-jmeter-5.6.3
+2026-11-30 19:09:06,787 INFO o.a.j.JMeter: user.dir  =D:\Ki?m th? ph?n m?m\HW5\test-plans
+2026-11-30 19:09:06,787 INFO o.a.j.JMeter: PWD       =D:\Ki?m th? ph?n m?m\HW5\test-plans
+2026-11-30 19:09:06,788 INFO o.a.j.JMeter: IP: 10.0.110.250 Name: DESKTOP-H61AH5R FullName: DESKTOP-H61AH5R
+2026-11-30 19:09:06,798 INFO o.a.j.s.FileServer: Default base='D:\Ki?m th? ph?n m?m\HW5\test-plans'
+2026-11-30 19:09:06,800 INFO o.a.j.s.FileServer: Set new base='D:\Ki?m th? ph?n m?m\HW5\test-plans'
+2026-11-30 19:09:06,941 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-30 19:09:06,959 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-30 19:09:06,961 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-30 19:09:06,963 INFO o.a.j.s.SaveService: Loading file: 23120382_Load_20261130.jmx
+2026-11-30 19:09:07,021 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 19:09:07,021 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 19:09:07,022 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 19:09:07,022 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 19:09:07,022 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-30 19:09:07,022 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-30 19:09:07,067 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-11-30 19:09:07,074 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-30 19:09:07,074 INFO o.a.j.s.SampleEvent: List of sample_variables: [email, iter, orderId]
+2026-11-30 19:09:07,074 INFO o.a.j.s.SampleEvent: List of sample_variables: [email, iter, orderId]
+2026-11-30 19:09:07,077 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-11-30 19:09:07,077 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-11-30 19:09:07,103 INFO o.a.j.r.ClassFinder: Will scan jar D:\tools\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-1.6.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-11-30 19:09:07,160 INFO o.a.j.r.ClassFinder: Will scan jar D:\tools\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-casutg-2.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-11-30 19:09:07,324 INFO o.a.j.JMeter: Running test (1796040547324)
+2026-11-30 19:09:07,335 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : TG_Account_Orders_Load
+2026-11-30 19:09:07,335 INFO o.a.j.e.StandardJMeterEngine: Starting 2 threads for group TG_Account_Orders_Load.
+2026-11-30 19:09:07,335 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-30 19:09:07,335 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=2 ramp-up=1 delayedStart=false
+2026-11-30 19:09:07,340 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-11-30 19:09:07,340 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-30 19:09:07,346 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Load 1-1
+2026-11-30 19:09:07,348 INFO o.a.j.s.FileServer: Stored: ../evidence/smoke-v2/data_neg/addresses.csv
+2026-11-30 19:09:07,359 INFO o.a.j.s.FileServer: Stored: ../evidence/smoke-v2/data_neg/order_cases.csv
+2026-11-30 19:09:07,360 INFO o.a.j.s.FileServer: Stored: ../evidence/smoke-v2/data_neg/users.csv
+2026-11-30 19:09:07,844 INFO o.a.j.t.JMeterThread: Thread started: TG_Account_Orders_Load 1-2
+2026-11-30 19:09:08,639 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = DESKTOP-H61AH5R
+2026-11-30 19:09:08,647 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-11-30 19:09:08,648 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-11-30 19:09:08,649 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-11-30 19:09:08,649 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-11-30 19:09:08,649 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-11-30 19:09:30,398 INFO o.a.j.r.Summariser: summary +     23 in 00:00:23 =    1.0/s Avg:     3 Min:     1 Max:    27 Err:    23 (100.00%) Active: 2 Started: 2 Finished: 0
+2026-11-30 19:09:36,132 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Load 1-1
+2026-11-30 19:09:36,846 INFO o.a.j.t.JMeterThread: Thread finished: TG_Account_Orders_Load 1-2
+2026-11-30 19:09:36,846 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-30 19:09:36,846 INFO o.a.j.s.FileServer: Close: ../evidence/smoke-v2/data_neg/order_cases.csv
+2026-11-30 19:09:36,846 INFO o.a.j.s.FileServer: Close: ../evidence/smoke-v2/data_neg/addresses.csv
+2026-11-30 19:09:36,846 INFO o.a.j.s.FileServer: Close: ../evidence/smoke-v2/data_neg/users.csv
+2026-11-30 19:09:36,846 INFO o.a.j.r.Summariser: summary +      6 in 00:00:06 =    0.9/s Avg:     2 Min:     2 Max:     3 Err:     6 (100.00%) Active: 0 Started: 2 Finished: 2
+2026-11-30 19:09:36,846 INFO o.a.j.r.Summariser: summary =     29 in 00:00:30 =    1.0/s Avg:     3 Min:     1 Max:    27 Err:    29 (100.00%)
